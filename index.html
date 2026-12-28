@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ProShot Club — Elite Badminton Training &amp; Footwork Journal</title>
-  <meta name="description" content="Technical badminton training articles covering split-step timing, footwork efficiency, smash mechanics, defense, net play, and match conditioning." />
+  <title>ProShot Club — Badminton Technique &amp; Court Mechanics</title>
+  <meta name="description" content="Technical badminton training breakdowns covering split-step timing, footwork geometry, smash mechanics, defense, net play, and court conditioning." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -14,21 +14,33 @@
         <span class="brand-mark">PS</span>
         <span>
           <strong>ProShot Club</strong>
-          <small>Badminton Technique, Footwork &amp; Drills</small>
+          <small>Badminton Biomechanics &amp; Drills</small>
         </span>
       </a>
       <div class="search-wrap">
-        <input type="search" id="searchInput" placeholder="Search 100+ training articles..." aria-label="Search articles" />
+        <input type="search" id="searchInput" placeholder="Search 100 training briefs..." aria-label="Search articles" />
       </div>
     </div>
   </header>
 
   <main class="container">
     <section id="listView">
-      <div class="hero">
-        <span class="eyebrow">Technical Training Library</span>
-        <h1>Precision footwork, biomechanics, and court craft.</h1>
-        <p>Structured badminton training breakdowns: split-step timing, pronation power, defensive absorption, deception, and multi-shuttle drills.</p>
+      <div class="hero-stage">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Technical Training Library</span>
+            <h1>Precision footwork, biomechanics, and court craft.</h1>
+            <p>Court-tested drill breakdowns and mechanical schematics: split-step timing, pronation snap, defensive absorption, net deception, and interval conditioning.</p>
+            <div class="hero-stats">
+              <div><strong>1.524 m</strong><span>Net Tape Spec</span></div>
+              <div><strong>150 ms</strong><span>Contact Window</span></div>
+              <div><strong>100</strong><span>Drill Briefs</span></div>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="assets/hero-court.jpg" alt="Feather shuttlecock suspended mid-air above a dark badminton court" class="hero-img" />
+          </div>
+        </div>
       </div>
 
       <div class="toolbar">
@@ -36,13 +48,14 @@
         <div class="count-label" id="resultCount">Loading articles...</div>
       </div>
 
+      <div id="featuredSlot"></div>
       <div class="post-grid" id="postGrid"></div>
 
       <div class="pagination" id="pagination"></div>
     </section>
 
     <article id="readerView" class="reader hidden">
-      <button class="back-btn" id="backBtn">&larr; Back to training library</button>
+      <a href="#/" class="back-btn" id="backBtn">&larr; Back to training library</a>
       <div class="reader-meta" id="readerMeta"></div>
       <h1 class="reader-title" id="readerTitle"></h1>
       <p class="reader-excerpt" id="readerExcerpt"></p>
@@ -54,7 +67,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 ProShot Club &bull; proshot.club</span>
-      <span>High-Performance Badminton Training</span>
+      <span>Badminton Performance Archive</span>
     </div>
   </footer>
 
