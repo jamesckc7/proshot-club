@@ -171,11 +171,11 @@ function renderList() {
   let gridPosts = filtered;
   if (currentPage === 1 && !searchQuery.trim() && filtered.length > 0) {
     const lead = filtered[0];
-    const leadPhoto = CATEGORY_PHOTOS[lead.category] || "assets/hero-court.jpg";
+    const leadPhoto = lead.photoUrl || CATEGORY_PHOTOS[lead.category] || "assets/hero-court.jpg";
     gridPosts = filtered.slice(1);
     featuredSlot.innerHTML = `
       <a class="featured-card" href="#/post/${lead.slug}">
-        <img src="${leadPhoto}" alt="${lead.category}" />
+        <img src="${leadPhoto}" alt="${lead.title}" referrerpolicy="no-referrer" />
         <div class="featured-content">
           <span class="featured-tag">Featured Brief &bull; ${lead.category} &bull; ${lead.date}</span>
           <h2>${lead.title}</h2>
@@ -199,10 +199,14 @@ function renderList() {
   } else {
     postGrid.innerHTML = pageItems
       .map((post, idx) => {
-        const photo = CATEGORY_PHOTOS[post.category] || "assets/hero-court.jpg";
+        const photo = post.photoUrl || CATEGORY_PHOTOS[post.category] || "assets/hero-court.jpg";
+        const visual =
+          post.cardVisual === "svg"
+            ? `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildCourtDiagramSvg(post)}</div>`
+            : `<img src="${photo}" alt="${post.title}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
         return `
       <a class="card" href="#/post/${post.slug}" style="animation-delay:${idx * 20}ms">
-        <img src="${photo}" alt="${post.category}" class="card-thumb" loading="lazy" />
+        ${visual}
         <div class="card-body">
           <div class="card-meta">
             <span class="card-cat">${post.category}</span>
@@ -250,7 +254,8 @@ function renderReader(slug) {
     return;
   }
   const post = allPosts[index];
-  const photo = CATEGORY_PHOTOS[post.category] || "assets/hero-court.jpg";
+  const photo = post.photoUrl || CATEGORY_PHOTOS[post.category] || "assets/hero-court.jpg";
+  const credit = post.photoCredit ? ` (${post.photoCredit})` : "";
   const cap1 = post.figureCaption || `${post.category} — On-court posture and contact reference.`;
 
   document.getElementById("readerMeta").innerHTML = `
@@ -265,8 +270,8 @@ function renderReader(slug) {
 
   const photoFigure = `
     <figure class="visual-figure">
-      <img src="${photo}" alt="${post.title} — on-court reference" />
-      <figcaption>Figure 1: ${cap1}</figcaption>
+      <img src="${photo}" alt="${post.title} — on-court reference" referrerpolicy="no-referrer" />
+      <figcaption>Figure 1: ${cap1}${credit}</figcaption>
     </figure>
   `;
 
