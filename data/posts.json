@@ -27,7 +27,7 @@
         "bullets": [
           "Feeder Hold-and-Flick Drill: Stand at base while a partner feeds from the rear court, varying swing pauses; perform 3 sets of 12 reps touching down on string contact.",
           "Audio-Visual Clap React: Drop into a low split as a coach claps on racket-impact simulation and point-calls a corner; complete 4 sets of 8 reactive exits with 30 seconds rest.",
-          "Shadow Rhythm Mirror: Shadow an opponent's footwork video on a screen and execute 20 consecutive split steps locked strictly to their overhead contact frames."
+          "Shadow Rhythm Mirror: Shadow an opponent's footwork video on a screen and execute 8 to 10 consecutive split steps locked strictly to their overhead contact frames."
         ],
         "heading": "Auditory-Visual Timing Drills"
       }
@@ -37,15 +37,16 @@
     "title": "Why Your Split Step Feels Late—And the Exact Millisecond to Land",
     "id": 1,
     "date": "2026-12-27",
-    "figureCaption": "Why Your Split Step Feels Late—And the Exact Millisecond to Land — Reference posture and contact zone.",
+    "figureCaption": "Why Your Split Step Feels Late—And the Exact Millisecond to Land — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -88,15 +89,16 @@
     "title": "Stop Swinging Harder: Forearm Pronation Is Where Smash Speed Lives",
     "id": 2,
     "date": "2026-12-07",
-    "figureCaption": "Stop Swinging Harder: Forearm Pronation Is Where Smash Speed Lives — Reference posture and contact zone.",
+    "figureCaption": "Stop Swinging Harder: Forearm Pronation Is Where Smash Speed Lives — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -139,15 +141,16 @@
     "title": "The Neutral Thumb-Bevel Hold That Covers Both Hip Smashes",
     "id": 3,
     "date": "2026-11-17",
-    "figureCaption": "The Neutral Thumb-Bevel Hold That Covers Both Hip Smashes — Reference posture and contact zone.",
+    "figureCaption": "The Neutral Thumb-Bevel Hold That Covers Both Hip Smashes — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -178,7 +181,7 @@
       {
         "body": "High-repetition feeding at short range trains the sensory feedback needed to feel cork friction across the strings. Introduce subtle height and pace variations from the feeder so the player learns to adjust grip softness under realistic time pressure. Track spin quality by observing whether the shuttle flips at least two full revolutions before crossing the net tape.",
         "bullets": [
-          "Self-Tumble 50: Stand at the service line, toss shuttles vertically off the racket face, and execute 50 consecutive spinning touches aiming to land within 30 centimeters of the net.",
+          "Self-Tumble 10x5: Stand at the service line, toss shuttles vertically off the racket face, and execute 10 consecutive spinning touches (repeat for 5 sets) aiming to land within 30 centimeters of the net.",
           "Alternating Forehand-Backhand Brush: Have a feeder hand-toss flat shuttles to alternating corners while you recover only one step from center and play high-spin responses.",
           "Tape-Skim Target Box: Place two towels 40 centimeters past the net on the opponent's side and require 8 out of 10 spinning net shots to land inside the zone."
         ],
@@ -190,15 +193,16 @@
     "title": "Tumbling Net Shots: Micro-Finger Control Over Wrist Swing",
     "id": 4,
     "date": "2026-10-28",
-    "figureCaption": "Tumbling Net Shots: Micro-Finger Control Over Wrist Swing — Reference posture and contact zone.",
+    "figureCaption": "Tumbling Net Shots: Micro-Finger Control Over Wrist Swing — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "net",
+    "visualType": "defensive_lift",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -241,15 +245,16 @@
     "title": "Train Like a Third-Game Rally: Badminton Alactic HIIT Intervals",
     "id": 5,
     "date": "2026-10-08",
-    "figureCaption": "Train Like a Third-Game Rally: Badminton Alactic HIIT Intervals — Reference posture and contact zone.",
+    "figureCaption": "Train Like a Third-Game Rally: Badminton Alactic HIIT Intervals — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "conditioning",
+    "visualType": "conditioning_intervals",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -291,15 +296,16 @@
     "title": "Two Split Steps Every Match Demands",
     "id": 6,
     "date": "2026-12-26",
-    "figureCaption": "Two Split Steps Every Match Demands — Reference posture and contact zone.",
+    "figureCaption": "Two Split Steps Every Match Demands — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "footwork",
+    "visualType": "smash_steep",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -341,15 +347,16 @@
     "title": "Tight Grip Kills Racket Speed: How to Relax Until the Last 50 ms",
     "id": 7,
     "date": "2026-12-06",
-    "figureCaption": "Tight Grip Kills Racket Speed: How to Relax Until the Last 50 ms — Reference posture and contact zone.",
+    "figureCaption": "Tight Grip Kills Racket Speed: How to Relax Until the Last 50 ms — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "attack",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -391,15 +398,16 @@
     "title": "Why Late Defense Starts Before the Smash: Forward Racket Staging",
     "id": 8,
     "date": "2026-11-16",
-    "figureCaption": "Why Late Defense Starts Before the Smash: Forward Racket Staging — Reference posture and contact zone.",
+    "figureCaption": "Why Late Defense Starts Before the Smash: Forward Racket Staging — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -431,7 +439,7 @@
         "bullets": [
           "Drop-Off-Smash Absorption: Partner hits half-pace smashes from midcourt while you absorb the pace into a tight tumbling net drop 15 times per set.",
           "Three-Height Ladder: Feeder sends shuttles at tape height, waist height, and knee height in random order, requiring continuous adjustment of stringbed tilt.",
-          "Net-Tape Clearance Challenge: Stretch a visual string 15 centimeters above the net and play 20 consecutive drops through the window without touching either line."
+          "Net-Tape Clearance Challenge: Stretch a visual string 15 centimeters above the net and play 8 to 10 consecutive drops through the window without touching either line."
         ],
         "heading": "Precision Tight-Drop Protocols"
       }
@@ -441,15 +449,16 @@
     "title": "How to Keep Your Tight Net Drop Scraping the Tape Under Pressure",
     "id": 9,
     "date": "2026-10-27",
-    "figureCaption": "How to Keep Your Tight Net Drop Scraping the Tape Under Pressure — Reference posture and contact zone.",
+    "figureCaption": "How to Keep Your Tight Net Drop Scraping the Tape Under Pressure — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -491,15 +500,16 @@
     "title": "30-Second Shadow Bursts for Crisp Footwork When Legs Are Heavy",
     "id": 10,
     "date": "2026-10-07",
-    "figureCaption": "30-Second Shadow Bursts for Crisp Footwork When Legs Are Heavy — Reference posture and contact zone.",
+    "figureCaption": "30-Second Shadow Bursts for Crisp Footwork When Legs Are Heavy — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
-      "x": 300,
-      "y": 210,
-      "originX": 300,
-      "originY": 210
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "conditioning",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -538,15 +548,16 @@
     "title": "Directional Split-Step Pre-Loading: Asymmetrical Force Generation for Faster Exits",
     "id": 11,
     "date": "2026-12-25",
-    "figureCaption": "Directional Split-Step Pre-Loading: Asymmetrical Force Generation for Faster Exits — Reference posture and contact zone.",
+    "figureCaption": "Directional Split-Step Pre-Loading: Asymmetrical Force Generation for Faster Exits — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -585,22 +596,23 @@
     "title": "Ground-to-Strings Power: Sequencing the Smash Kinetic Chain",
     "id": 12,
     "date": "2026-12-05",
-    "figureCaption": "Ground-to-Strings Power: Sequencing the Smash Kinetic Chain — Reference posture and contact zone.",
+    "figureCaption": "Ground-to-Strings Power: Sequencing the Smash Kinetic Chain — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "attack",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
   },
   {
     "category": "Defense & Counter",
-    "excerpt": "A soft defensive block strips kinetic energy from a 300-km/h smash and drops the shuttle tight to the net cord. The secret lies in passive stringbed give and micro-timed grip relaxation rather than pulling the racket backward prematurely.",
+    "excerpt": "A soft defensive block strips kinetic energy from a 240+ km/h smash and drops the shuttle tight to the net cord. The secret lies in passive stringbed give and micro-timed grip relaxation rather than pulling the racket backward prematurely.",
     "readTime": "2 min read",
     "sections": [
       {
@@ -620,7 +632,7 @@
       {
         "body": "Precision touch under high velocity demands high-repetition calibration against steep downward trajectories. Use elevated feeders standing on a sturdy coaching box or elevated platform to replicate jump-smash angles cleanly. Track landing depth strictly inside the front service area to ensure blocks force the opponent to lift.",
         "bullets": [
-          "Have an elevated feeder deliver 20 consecutive steep smashes toward your forecourt hip while you aim every soft block to land before the short service line.",
+          "Have an elevated feeder deliver 8 to 10 consecutive steep smashes toward your midcourt hip while you aim every soft block to land before the short service line.",
           "Run a two-zone touch challenge where straight blocks must clear the net within 15 centimeters of the tape and land cleanly inside the front service line.",
           "Pair soft blocks with live front-court pressure by placing a net player on the feeding side who intercepts any return higher than 20 centimeters above the tape."
         ],
@@ -629,18 +641,19 @@
     ],
     "slug": "absorbing-smash-pace-soft-blocks",
     "takeaway": "Let soft finger compliance absorb the smash's speed instead of pulling the racket back away from the shuttle.",
-    "title": "Absorbing Smash Pace with Soft Blocks: Deceleration Mechanics at the Net",
+    "title": "Absorbing Smash Pace with Soft Blocks From Midcourt Defense",
     "id": 13,
     "date": "2026-11-15",
-    "figureCaption": "Absorbing Smash Pace with Soft Blocks: Deceleration Mechanics at the Net — Reference posture and contact zone.",
+    "figureCaption": "Absorbing Smash Pace with Soft Blocks From Midcourt Defense — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 215
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "defense",
+    "visualType": "defensive_block",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -679,15 +692,16 @@
     "title": "Cross-Court Net Hairpin: Holding the Racket Face Until Impact",
     "id": 14,
     "date": "2026-10-26",
-    "figureCaption": "Cross-Court Net Hairpin: Holding the Racket Face Until Impact — Reference posture and contact zone.",
+    "figureCaption": "Cross-Court Net Hairpin: Holding the Racket Face Until Impact — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Net",
-      "x": 445,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -726,15 +740,16 @@
     "title": "Single-Leg Stability and Knee Protection for High-Impact Lunge Braking",
     "id": 15,
     "date": "2026-10-06",
-    "figureCaption": "Single-Leg Stability and Knee Protection for High-Impact Lunge Braking — Reference posture and contact zone.",
+    "figureCaption": "Single-Leg Stability and Knee Protection for High-Impact Lunge Braking — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Net",
-      "x": 445,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "conditioning",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -777,15 +792,16 @@
     "title": "Central Base Recovery: Dynamic Angle Bisecting and Elastic Rebound Mechanics",
     "id": 16,
     "date": "2026-12-24",
-    "figureCaption": "Central Base Recovery: Dynamic Angle Bisecting and Elastic Rebound Mechanics — Reference posture and contact zone.",
+    "figureCaption": "Central Base Recovery: Dynamic Angle Bisecting and Elastic Rebound Mechanics — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "photo"
@@ -828,15 +844,16 @@
     "title": "Jump Smash Takeoff & Landing Without Sacrificing Next-Shot Recovery",
     "id": 17,
     "date": "2026-12-04",
-    "figureCaption": "Jump Smash Takeoff & Landing Without Sacrificing Next-Shot Recovery — Reference posture and contact zone.",
+    "figureCaption": "Jump Smash Takeoff & Landing Without Sacrificing Next-Shot Recovery — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "attack",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -876,18 +893,19 @@
     ],
     "slug": "tight-cross-court-defensive-block",
     "takeaway": "Pre-set the diagonal stringbed angle early and guide the shuttle across with compact finger pressure to beat the net poacher.",
-    "title": "Stealing the Net Off a 300-km/h Smash: The Tight Cross-Court Block",
+    "title": "Stealing the Net Off a 240+ km/h Smash: The Tight Cross-Court Block",
     "id": 18,
     "date": "2026-11-14",
-    "figureCaption": "Stealing the Net Off a 300-km/h Smash: The Tight Cross-Court Block — Reference posture and contact zone.",
+    "figureCaption": "Stealing the Net Off a 240+ km/h Smash: The Tight Cross-Court Block — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 225
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "defense",
+    "visualType": "defensive_block",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -930,15 +948,16 @@
     "title": "Timing the Net Brush and Kill on Loose Replies",
     "id": 19,
     "date": "2026-10-25",
-    "figureCaption": "Timing the Net Brush and Kill on Loose Replies — Reference posture and contact zone.",
+    "figureCaption": "Timing the Net Brush and Kill on Loose Replies — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -981,15 +1000,16 @@
     "title": "Decelerating 2,000°/s Smashes: Rotator Cuff Prehab for Heavy Overhead Weeks",
     "id": 20,
     "date": "2026-10-05",
-    "figureCaption": "Decelerating 2,000°/s Smashes: Rotator Cuff Prehab for Heavy Overhead Weeks — Reference posture and contact zone.",
+    "figureCaption": "Decelerating 2,000°/s Smashes: Rotator Cuff Prehab for Heavy Overhead Weeks — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 450,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "conditioning",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1032,15 +1052,16 @@
     "title": "6-Point Shadow Footwork: Building Multi-Planar Efficiency and Match-Paced Rhythm",
     "id": 21,
     "date": "2026-12-23",
-    "figureCaption": "6-Point Shadow Footwork: Building Multi-Planar Efficiency and Match-Paced Rhythm — Reference posture and contact zone.",
+    "figureCaption": "6-Point Shadow Footwork: Building Multi-Planar Efficiency and Match-Paced Rhythm — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1083,15 +1104,16 @@
     "title": "Zero-Recovery-Delay Offense: The Midcourt Stick Smash Snap",
     "id": 22,
     "date": "2026-12-03",
-    "figureCaption": "Zero-Recovery-Delay Offense: The Midcourt Stick Smash Snap — Reference posture and contact zone.",
+    "figureCaption": "Zero-Recovery-Delay Offense: The Midcourt Stick Smash Snap — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "attack",
+    "visualType": "defensive_lift",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1134,15 +1156,16 @@
     "title": "The Deep Defensive Lift: Buying 1.2 Seconds When Trapped Below the Tape",
     "id": 23,
     "date": "2026-11-13",
-    "figureCaption": "The Deep Defensive Lift: Buying 1.2 Seconds When Trapped Below the Tape — Reference posture and contact zone.",
+    "figureCaption": "The Deep Defensive Lift: Buying 1.2 Seconds When Trapped Below the Tape — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "defense",
+    "visualType": "defensive_lift",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1185,15 +1208,16 @@
     "title": "Late Hold-and-Flick Deception at the Net",
     "id": 24,
     "date": "2026-10-24",
-    "figureCaption": "Late Hold-and-Flick Deception at the Net — Reference posture and contact zone.",
+    "figureCaption": "Late Hold-and-Flick Deception at the Net — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1236,15 +1260,16 @@
     "title": "Wrist and Forearm Endurance: Sustaining Late-Match Racket-Head Speed",
     "id": 25,
     "date": "2026-10-04",
-    "figureCaption": "Wrist and Forearm Endurance: Sustaining Late-Match Racket-Head Speed — Reference posture and contact zone.",
+    "figureCaption": "Wrist and Forearm Endurance: Sustaining Late-Match Racket-Head Speed — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "conditioning",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1286,15 +1311,16 @@
     "title": "Chasse or Crossover Run? Choosing the Fastest Gait Under Pressure",
     "id": 26,
     "date": "2026-12-22",
-    "figureCaption": "Chasse or Crossover Run? Choosing the Fastest Gait Under Pressure — Reference posture and contact zone.",
+    "figureCaption": "Chasse or Crossover Run? Choosing the Fastest Gait Under Pressure — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1336,15 +1362,16 @@
     "title": "Half-Smash Angle Variation: Using Deceptive Pace to Break Defensive Rhythm",
     "id": 27,
     "date": "2026-12-02",
-    "figureCaption": "Half-Smash Angle Variation: Using Deceptive Pace to Break Defensive Rhythm — Reference posture and contact zone.",
+    "figureCaption": "Half-Smash Angle Variation: Using Deceptive Pace to Break Defensive Rhythm — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "attack",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1386,15 +1413,16 @@
     "title": "Turning Heavy Smashes Into Flat Counter-Drives",
     "id": 28,
     "date": "2026-11-12",
-    "figureCaption": "Turning Heavy Smashes Into Flat Counter-Drives — Reference posture and contact zone.",
+    "figureCaption": "Turning Heavy Smashes Into Flat Counter-Drives — On-court reference.",
     "courtTarget": {
       "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "defense",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1436,15 +1464,16 @@
     "title": "Executing the Fake Lift to Tight Net Drop",
     "id": 29,
     "date": "2026-10-23",
-    "figureCaption": "Executing the Fake Lift to Tight Net Drop — Reference posture and contact zone.",
+    "figureCaption": "Executing the Fake Lift to Tight Net Drop — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "net",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1486,15 +1515,16 @@
     "title": "Sub-200ms Court Contact: Low-Volume Plyometrics for Jump-Smash Height",
     "id": 30,
     "date": "2026-10-03",
-    "figureCaption": "Sub-200ms Court Contact: Low-Volume Plyometrics for Jump-Smash Height — Reference posture and contact zone.",
+    "figureCaption": "Sub-200ms Court Contact: Low-Volume Plyometrics for Jump-Smash Height — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
-      "x": 300,
-      "y": 210,
-      "originX": 300,
-      "originY": 210
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "conditioning",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1533,15 +1563,16 @@
     "title": "Front-Court Lunge Knee Alignment: Protecting the Joint While Maximizing Braking Power",
     "id": 31,
     "date": "2026-12-21",
-    "figureCaption": "Front-Court Lunge Knee Alignment: Protecting the Joint While Maximizing Braking Power — Reference posture and contact zone.",
+    "figureCaption": "Front-Court Lunge Knee Alignment: Protecting the Joint While Maximizing Braking Power — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 145,
+      "y": 225,
       "originX": 300,
-      "originY": 225
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1580,15 +1611,16 @@
     "title": "Body-Line Smash Targeting: Attacking the Forehand-Backhand Transition Pocket",
     "id": 32,
     "date": "2026-12-01",
-    "figureCaption": "Body-Line Smash Targeting: Attacking the Forehand-Backhand Transition Pocket — Reference posture and contact zone.",
+    "figureCaption": "Body-Line Smash Targeting: Attacking the Forehand-Backhand Transition Pocket — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Rear",
-      "x": 130,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "attack",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1627,15 +1659,16 @@
     "title": "Defending Body Smashes Cleanly: Creating Torso Clearance Around the Hip and Chest",
     "id": 33,
     "date": "2026-11-11",
-    "figureCaption": "Defending Body Smashes Cleanly: Creating Torso Clearance Around the Hip and Chest — Reference posture and contact zone.",
+    "figureCaption": "Defending Body Smashes Cleanly: Creating Torso Clearance Around the Hip and Chest — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Rear",
-      "x": 470,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -1674,15 +1707,16 @@
     "title": "Engineering Relentless Doubles Low Serve Consistency",
     "id": 34,
     "date": "2026-10-22",
-    "figureCaption": "Engineering Relentless Doubles Low Serve Consistency — Reference posture and contact zone.",
+    "figureCaption": "Engineering Relentless Doubles Low Serve Consistency — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 110,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "net",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1721,15 +1755,16 @@
     "title": "Core Anti-Rotation Strength: Locking Down Torque for Faster Base Recovery",
     "id": 35,
     "date": "2026-10-02",
-    "figureCaption": "Core Anti-Rotation Strength: Locking Down Torque for Faster Base Recovery — Reference posture and contact zone.",
+    "figureCaption": "Core Anti-Rotation Strength: Locking Down Torque for Faster Base Recovery — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
-      "x": 300,
-      "y": 210,
-      "originX": 300,
-      "originY": 210
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "conditioning",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1772,15 +1807,16 @@
     "title": "Scissor-Kick Rear-Court Rotation: Generating Torque and Forward Recovery Momentum",
     "id": 36,
     "date": "2026-12-20",
-    "figureCaption": "Scissor-Kick Rear-Court Rotation: Generating Torque and Forward Recovery Momentum — Reference posture and contact zone.",
+    "figureCaption": "Scissor-Kick Rear-Court Rotation: Generating Torque and Forward Recovery Momentum — On-court reference.",
     "courtTarget": {
       "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "footwork",
+    "visualType": "flat_drive",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1791,7 +1827,7 @@
     "readTime": "3 min read",
     "sections": [
       {
-        "body": "Due to a feather shuttlecock's high drag coefficient, a smash leaving the strings at 350 km/h decelerates rapidly within the first few meters, meaning court geometry governs defensive difficulty as much as initial speed. Contacting the shuttle at full upward reach and slightly ahead of the hitting shoulder lowers the downward trajectory angle, shrinking the defender's effective reaction arc and forcing them to dig upward below knee level. From deep behind the baseline, maximizing pure horizontal speed gives defenders flat waist-high contact timing; from mid-to-three-quarter court, maximizing downward steepness slices through their defensive radius before they can extend.",
+        "body": "Due to a feather shuttlecock's high drag coefficient, a smash leaving the strings at 260+ km/h decelerates rapidly within the first few meters, meaning court geometry governs defensive difficulty as much as initial speed. Contacting the shuttle at full upward reach and slightly ahead of the hitting shoulder lowers the downward trajectory angle, shrinking the defender's effective reaction arc and forcing them to dig upward below knee level. From deep behind the baseline, maximizing pure horizontal speed gives defenders flat waist-high contact timing; from mid-to-three-quarter court, maximizing downward steepness slices through their defensive radius before they can extend.",
         "bullets": [
           "Strike at maximum vertical extension with the hitting arm straight at impact to gain every available centimeter of downward angle.",
           "Position your contact point 20 to 30 centimeters in front of your torso so pronation naturally drives the shuttle downward rather than forward.",
@@ -1823,15 +1859,16 @@
     "title": "Steepness vs. Raw Speed: Optimizing Contact Height and Shuttle Trajectory",
     "id": 37,
     "date": "2026-11-30",
-    "figureCaption": "Steepness vs. Raw Speed: Optimizing Contact Height and Shuttle Trajectory — Reference posture and contact zone.",
+    "figureCaption": "Steepness vs. Raw Speed: Optimizing Contact Height and Shuttle Trajectory — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "attack",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1874,15 +1911,16 @@
     "title": "Solving the Hip-Seam Trap: Forehand vs. Backhand Defense Rules",
     "id": 38,
     "date": "2026-11-10",
-    "figureCaption": "Solving the Hip-Seam Trap: Forehand vs. Backhand Defense Rules — Reference posture and contact zone.",
+    "figureCaption": "Solving the Hip-Seam Trap: Forehand vs. Backhand Defense Rules — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Rear",
-      "x": 470,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 145,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1914,7 +1952,7 @@
         "body": "Train with a live partner standing aggressively on the front service line whose sole job is to call 'flick' the instant they detect a cue before impact. Pair random flicks within high-volume low-serve blocks so your nervous system treats the flick as a micro-variation rather than a separate stroke. Prioritize landing within the 76-centimeter rear doubles corridor.",
         "bullets": [
           "10-to-1 Ratio Integration: Serve 10 low serves and slip in 1 unannounced flick serve per cycle while a partner attempts to intercept early at the front line.",
-          "Rear-Corridor Hoop Drop: Place target mats inside the backhand and forehand rear doubles alleys and aim 20 consecutive flicks to drop cleanly inside.",
+          "Rear-Corridor Hoop Drop: Place target mats inside the backhand and forehand rear doubles alleys and aim 8 to 10 consecutive flicks to drop cleanly inside.",
           "Eye-Fixation Drill: Keep your gaze locked strictly on the net tape throughout both low and flick serves to eliminate visual telegraphing."
         ],
         "heading": "Disguise and Depth-Accuracy Drills"
@@ -1925,15 +1963,16 @@
     "title": "Disguising the Doubles Flick Serve Inside Your Low Serve",
     "id": 39,
     "date": "2026-10-21",
-    "figureCaption": "Disguising the Doubles Flick Serve Inside Your Low Serve — Reference posture and contact zone.",
+    "figureCaption": "Disguising the Doubles Flick Serve Inside Your Low Serve — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 110,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "net",
+    "visualType": "defensive_lift",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1976,15 +2015,16 @@
     "title": "Staying Sharp Through Draw Round 4: Tournament Hydration & Fueling",
     "id": 40,
     "date": "2026-10-01",
-    "figureCaption": "Staying Sharp Through Draw Round 4: Tournament Hydration & Fueling — Reference posture and contact zone.",
+    "figureCaption": "Staying Sharp Through Draw Round 4: Tournament Hydration & Fueling — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Net",
-      "x": 445,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 48,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "conditioning",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2027,15 +2067,16 @@
     "title": "The China Jump: Intercepting Flat Clears Before They Pass You",
     "id": 41,
     "date": "2026-12-19",
-    "figureCaption": "The China Jump: Intercepting Flat Clears Before They Pass You — Reference posture and contact zone.",
+    "figureCaption": "The China Jump: Intercepting Flat Clears Before They Pass You — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Rear",
-      "x": 130,
-      "y": 82,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "footwork",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2067,7 +2108,7 @@
         "body": "Backhand clear drills must isolate the high-elbow supination snap before adding full rear-corner sprints under pressure. Focus first on relaxed grip transitions from forehand ready stance into the beveled thumb hold during the first two steps back. Measure success by depth past the doubles long service line rather than raw arm effort.",
         "bullets": [
           "Wall-Corner Supination Groove: Stand with your back angled toward a wall, raise your elbow high, and practice crisp pronation-to-supination shadow snaps with a relaxed-to-firm thumb press for 3 sets of 15 reps.",
-          "Static High-Lift Backhand Clear Set: Have a partner feed high shuttles slightly overhead into your backhand rear corner; plant the right leg (for right-handers) solidly at contact and drive 20 consecutive clears past the far doubles service line.",
+          "Static High-Lift Backhand Clear Set: Have a partner feed high shuttles slightly overhead into your backhand rear corner; plant the right leg (for right-handers) solidly at contact and drive 8 to 10 consecutive clears past the far doubles service line.",
           "Late-Recovery Split-to-Backhand Drill: Start at mid-court base, respond to a deceptive high flick to the backhand corner, execute a deep cross-or-straight clear, and recover immediately back to center across 3 sets of 8 shuttles."
         ],
         "heading": "Backhand Clear Mechanics Drills"
@@ -2078,15 +2119,16 @@
     "title": "Baseline-to-Baseline Backhand Clears: High Elbow and Supination Leverage",
     "id": 42,
     "date": "2026-11-29",
-    "figureCaption": "Baseline-to-Baseline Backhand Clears: High Elbow and Supination Leverage — Reference posture and contact zone.",
+    "figureCaption": "Baseline-to-Baseline Backhand Clears: High Elbow and Supination Leverage — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Rear",
-      "x": 470,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 450,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2129,15 +2171,16 @@
     "title": "Doubles Side-by-Side Spacing: Lane Ownership, Midline Priority, and Diagonal Coverage",
     "id": 43,
     "date": "2026-11-09",
-    "figureCaption": "Doubles Side-by-Side Spacing: Lane Ownership, Midline Priority, and Diagonal Coverage — Reference posture and contact zone.",
+    "figureCaption": "Doubles Side-by-Side Spacing: Lane Ownership, Midline Priority, and Diagonal Coverage — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "defense",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2169,7 +2212,7 @@
         "body": "Rehearse aggressive receiving with live mixed feeds so your brain calibrates the go/no-go threshold between rushing forward and jumping backward. Keep points alive for three shots after the receive so you immediately transition into front-court pressure or follow-up attacks. Track how frequently your return forces the serving pair to hit upward.",
         "bullets": [
           "High-Tape Drive & Follow: Partner serves low serves mixed with occasional flicks; rush every low serve above the tape into a flat hip drive and follow straight to the T.",
-          "Two-Target Split Decision: Place cones in the empty midcourt tramlines and the front net corners; call out the target zone aloud while intercepting 20 consecutive serves.",
+          "Two-Target Split Decision: Place cones in the empty midcourt tramlines and the front net corners; call out the target zone aloud while intercepting 8 to 10 consecutive serves.",
           "Flick-Recovery Conditioning: Partner fires 80 percent low serves and 20 percent flicks while you start inches from the service line, building explosive rear scissor-kick recovery."
         ],
         "heading": "First-Three-Shot Attack Drills"
@@ -2180,15 +2223,16 @@
     "title": "Winning Shot Two: Attacking Low Serves Above the Tape",
     "id": 44,
     "date": "2026-10-20",
-    "figureCaption": "Winning Shot Two: Attacking Low Serves Above the Tape — Reference posture and contact zone.",
+    "figureCaption": "Winning Shot Two: Attacking Low Serves Above the Tape — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 110,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2231,15 +2275,16 @@
     "title": "Between-Point Breathing Reset: Regulating Arousal in Fifteen-Second Rally Windows",
     "id": 45,
     "date": "2026-09-30",
-    "figureCaption": "Between-Point Breathing Reset: Regulating Arousal in Fifteen-Second Rally Windows — Reference posture and contact zone.",
+    "figureCaption": "Between-Point Breathing Reset: Regulating Arousal in Fifteen-Second Rally Windows — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "conditioning",
+    "visualType": "tactical_framework",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2281,15 +2326,16 @@
     "title": "Toe-First Braking: Saving Your Knees During Hard Rear-Court & Lateral Stops",
     "id": 46,
     "date": "2026-12-18",
-    "figureCaption": "Toe-First Braking: Saving Your Knees During Hard Rear-Court & Lateral Stops — Reference posture and contact zone.",
+    "figureCaption": "Toe-First Braking: Saving Your Knees During Hard Rear-Court & Lateral Stops — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 110,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "footwork",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2331,15 +2377,16 @@
     "title": "Round-the-Head Cross-Court Smash: Lateral Clearance and Early Pronation Angles",
     "id": 47,
     "date": "2026-11-28",
-    "figureCaption": "Round-the-Head Cross-Court Smash: Lateral Clearance and Early Pronation Angles — Reference posture and contact zone.",
+    "figureCaption": "Round-the-Head Cross-Court Smash: Lateral Clearance and Early Pronation Angles — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Rear",
-      "x": 470,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 450,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2350,7 +2397,7 @@
     "readTime": "3 min read",
     "sections": [
       {
-        "body": "Against smashes traveling faster than 300 km/h, pure post-contact reaction leaves too little time to move the racket across the body. High-level defense relies on reading kinematic cues in the opponent's kinetic chain during the final 150 milliseconds before contact: rear-foot push-off angle, hip-to-shoulder separation, elbow lead height, and whether the attacker's racket head drops steeply behind the back or stays higher for a cut drop. Timing your light split-step so your feet touch the floor just as the attacker's strings strike the shuttle loads the leg muscles precisely at maximum visual clarity. Track the attacker's upper chest and hitting shoulder rather than staring solely at the shuttle during their jump preparation to spot early power vs. drop cues.",
+        "body": "Against smashes traveling faster than 240+ km/h, pure post-contact reaction leaves too little time to move the racket across the body. High-level defense relies on reading kinematic cues in the opponent's kinetic chain during the final 150 milliseconds before contact: rear-foot push-off angle, hip-to-shoulder separation, elbow lead height, and whether the attacker's racket head drops steeply behind the back or stays higher for a cut drop. Timing your light split-step so your feet touch the floor just as the attacker's strings strike the shuttle loads the leg muscles precisely at maximum visual clarity. Track the attacker's upper chest and hitting shoulder rather than staring solely at the shuttle during their jump preparation to spot early power vs. drop cues.",
         "bullets": [
           "Notice racket-face orientation and wrist extension late in the swing—an angled, slicing follow-through path signals a sharp cross-court or steep drop rather than a flat line smash.",
           "Land your split step with knees bent and weight poised on the forefeet at the exact instant of opponent contact, eliminating wasted hop delay."
@@ -2381,15 +2428,16 @@
     "title": "Buying 150 Milliseconds: Pre-Contact Smash Cues Elite Defenders Read",
     "id": 48,
     "date": "2026-11-08",
-    "figureCaption": "Buying 150 Milliseconds: Pre-Contact Smash Cues Elite Defenders Read — Reference posture and contact zone.",
+    "figureCaption": "Buying 150 Milliseconds: Pre-Contact Smash Cues Elite Defenders Read — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2419,7 +2467,7 @@
       {
         "body": "Train T-rushing with strict visual triggers and variable serve trajectories so you master both lethal interception and instant emergency braking. Include follow-up third-shuttle responses from your training partner to simulate real doubles counter-drives. Measure success by clean winner percentage combined with zero net faults.",
         "bullets": [
-          "Release-Trigger Burst: Stand behind the service line and launch forward only after the server's shuttle leaves their fingers; execute 20 consecutive clean above-tape rushes.",
+          "Release-Trigger Burst: Stand behind the service line and launch forward only after the server's shuttle leaves their fingers; execute 8 to 10 consecutive clean above-tape rushes.",
           "Rushed-Push-to-Kill Sequence: Rush a low serve at the T with a fast flat push to the server's body, recover half a step, and kill their defensive block.",
           "Mixed-Serve Survival Set: Face 30 random serves (low T, wide low, and flick) from an aggressive stance, aiming to score cleanly on loose T serves without conceding direct flick aces."
         ],
@@ -2431,15 +2479,16 @@
     "title": "Tactical Timing and Grip Control When Rushing the Serve at the T",
     "id": 49,
     "date": "2026-10-19",
-    "figureCaption": "Tactical Timing and Grip Control When Rushing the Serve at the T — Reference posture and contact zone.",
+    "figureCaption": "Tactical Timing and Grip Control When Rushing the Serve at the T — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 110,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2481,15 +2530,16 @@
     "title": "Why Static Stretching Kills First-Step Pop: A 12-Minute Court Warm-Up",
     "id": 50,
     "date": "2026-09-29",
-    "figureCaption": "Why Static Stretching Kills First-Step Pop: A 12-Minute Court Warm-Up — Reference posture and contact zone.",
+    "figureCaption": "Why Static Stretching Kills First-Step Pop: A 12-Minute Court Warm-Up — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
-      "x": 300,
-      "y": 210,
-      "originX": 300,
-      "originY": 210
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "conditioning",
+    "visualType": "net_tumbling",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -2528,15 +2578,16 @@
     "title": "Forehand Rear-Court Footwork: Angular Loading and Scissor-Kick Exit",
     "id": 51,
     "date": "2026-12-17",
-    "figureCaption": "Forehand Rear-Court Footwork: Angular Loading and Scissor-Kick Exit — Reference posture and contact zone.",
+    "figureCaption": "Forehand Rear-Court Footwork: Angular Loading and Scissor-Kick Exit — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Rear",
-      "x": 130,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 48,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "footwork",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2575,15 +2626,16 @@
     "title": "Closing the Rally: Executing the Follow-Up Net Kill After a Smash",
     "id": 52,
     "date": "2026-11-27",
-    "figureCaption": "Closing the Rally: Executing the Follow-Up Net Kill After a Smash — Reference posture and contact zone.",
+    "figureCaption": "Closing the Rally: Executing the Follow-Up Net Kill After a Smash — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 215
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "attack",
+    "visualType": "defensive_block",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2622,15 +2674,16 @@
     "title": "Transitioning from Defense to Attack: Turning Smash Blocks into Flat Counters",
     "id": 53,
     "date": "2026-11-07",
-    "figureCaption": "Transitioning from Defense to Attack: Turning Smash Blocks into Flat Counters — Reference posture and contact zone.",
+    "figureCaption": "Transitioning from Defense to Attack: Turning Smash Blocks into Flat Counters — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 225
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "defense",
+    "visualType": "defensive_block",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2657,7 +2710,7 @@
       {
         "body": "Training the flat push requires live front-court visual pressure so you calibrate speed against an active racket. Structured feeding routines should force late decision-making between a tight hairpin drop and an explosive flat pass down the tramlines. Keep rep blocks high-tempo to groove compact finger snap under match-like fatigue.",
         "bullets": [
-          "Run 2-on-1 Net Pressure: A feeder alternates drops while a live front defender crowds the tape; execute 20 consecutive pushes past their reach to either midcourt sideline.",
+          "Run 2-on-1 Net Pressure: A feeder alternates drops while a live front defender crowds the tape; execute 8 to 10 consecutive pushes past their reach to either midcourt sideline.",
           "Perform Blind-Cue Push vs. Hairpin: A partner points left, right, or holds still just as you lunge in—play a tight drop if they step forward late, or snap a flat push if they freeze at the T.",
           "Practice Backhand & Forehand Half-Court Push-Lifts: Feed low shuttles from the service line and drive flat pushes strictly into target boxes placed between the service line and midcourt boundary."
         ],
@@ -2669,15 +2722,16 @@
     "title": "Bypassing the Net Rusher: The Disguised Flat Net Push",
     "id": 54,
     "date": "2026-10-18",
-    "figureCaption": "Bypassing the Net Rusher: The Disguised Flat Net Push — Reference posture and contact zone.",
+    "figureCaption": "Bypassing the Net Rusher: The Disguised Flat Net Push — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "net",
+    "visualType": "flat_drive",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2694,12 +2748,12 @@
           "Hinge at the hip with a braced core during deep forehand and backhand lunges so your torso remains upright for fast backward recovery.",
           "Recover along the shortest bisector toward the central T rather than drifting backward after deep clears, conserving lateral energy across 21-point games."
         ],
-        "heading": "Core Anti-Rotation Principles"
+        "heading": "Four-Corner Attrition Principles"
       },
       {
         "body": "Players often undermine attrition rallies by rushing for low-margin winners before the opponent's recovery speed has visibly degraded. Flat, mid-depth clears or loose drops give fast movers time to take the shuttle above net-tape height and seize initiative. Over-committing toward the net after a defensive lift also leaves the rear corners exposed to an immediate punch clear.",
         "bullets": [],
-        "heading": "Rotational Trunk Stability"
+        "heading": "Diagonal Pattern Construction"
       },
       {
         "body": "Effective attrition conditioning links aerobic repeatability with sharp technical precision under elevated heart rate. Progressive multi-shuttle and pressure-feed drills train players to sustain deep rear-court length and crisp forecourt spins even when quadriceps fatigue sets in. Structure intervals with realistic 1:2 work-to-rest ratios that mirror elite rally cadence.",
@@ -2708,7 +2762,7 @@
           "Diagonal Length-and-Drop Loop: Play continuous 2-vs-1 rallies restricted to deep diagonal clears and tight straight net drops, rewarding any opponent lift that lands short of the doubles service line.",
           "30-Second High-Density Multi-Shuttle: Feed rapid alternating rear-corner clears and tight forehand net shots for 30 seconds (4 sets, 90 seconds rest) while demanding clean deep-tramline height."
         ],
-        "heading": "On-Court Core Transfer"
+        "heading": "Pressure-Rally Endurance Drills"
       }
     ],
     "slug": "singles-four-corner-attrition-tactics",
@@ -2716,15 +2770,16 @@
     "title": "Singles Four-Corner Attrition Tactics: Engineering Fatigue Across the Diagonal",
     "id": 55,
     "date": "2026-09-28",
-    "figureCaption": "Singles Four-Corner Attrition Tactics: Engineering Fatigue Across the Diagonal — Reference posture and contact zone.",
+    "figureCaption": "Singles Four-Corner Attrition Tactics: Engineering Fatigue Across the Diagonal — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Net",
-      "x": 445,
-      "y": 225,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "conditioning",
+    "visualType": "defensive_lift",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2767,15 +2822,16 @@
     "title": "Owning the Deep Backhand Corner: Around-the-Head Clearance & Braking",
     "id": 56,
     "date": "2026-12-16",
-    "figureCaption": "Owning the Deep Backhand Corner: Around-the-Head Clearance & Braking — Reference posture and contact zone.",
+    "figureCaption": "Owning the Deep Backhand Corner: Around-the-Head Clearance & Braking — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Rear",
-      "x": 470,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "footwork",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2818,15 +2874,16 @@
     "title": "Deception Through Symmetry: Identical Preparation for the Disguised Drop and Smash",
     "id": 57,
     "date": "2026-11-26",
-    "figureCaption": "Deception Through Symmetry: Identical Preparation for the Disguised Drop and Smash — Reference posture and contact zone.",
+    "figureCaption": "Deception Through Symmetry: Identical Preparation for the Disguised Drop and Smash — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "attack",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2839,7 +2896,7 @@
       {
         "body": "Multi-smash endurance relies on storing and releasing elastic energy through the ankles and knees rather than muscling each defensive lift with the shoulder. Between every shot, execute a compact micro-recovery hop so your feet land symmetrically just as the opponent's racket accelerates forward. Keep your non-racket arm slightly raised in front of your ribcage to counterbalance torso rotation and accelerate your return to neutral between shots six and ten.",
         "bullets": [
-          "Maintain a consistent an included knee angle of roughly 125 to 135 degrees (45 to 55 degrees of knee flexion) between shots instead of bouncing upright after each lift.",
+          "Maintain a consistent included knee angle of roughly 125 to 135 degrees (45 to 55 degrees of knee flexion) between shots instead of bouncing upright after each lift.",
           "Channel defensive power from rapid wrist-and-finger snap combined with subtle forearm supination on the backhand side rather than full elbow extension.",
           "Exhale sharply on each contact to prevent thoracic bracing that slows lateral shoulder recovery during long defensive sequences."
         ],
@@ -2869,15 +2926,16 @@
     "title": "The 5-to-10 Consecutive Smash Survival Protocol",
     "id": 58,
     "date": "2026-11-06",
-    "figureCaption": "The 5-to-10 Consecutive Smash Survival Protocol — Reference posture and contact zone.",
+    "figureCaption": "The 5-to-10 Consecutive Smash Survival Protocol — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 225
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "defense",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2920,15 +2978,16 @@
     "title": "Midcourt Drive-and-Step-In: Converting Flat Exchanges into Front-Court Control",
     "id": 59,
     "date": "2026-10-17",
-    "figureCaption": "Midcourt Drive-and-Step-In: Converting Flat Exchanges into Front-Court Control — Reference posture and contact zone.",
+    "figureCaption": "Midcourt Drive-and-Step-In: Converting Flat Exchanges into Front-Court Control — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "net",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2971,15 +3030,16 @@
     "title": "Pinning the Overhead Backhand: Compressing Angles to Force Short Replies",
     "id": 60,
     "date": "2026-09-27",
-    "figureCaption": "Pinning the Overhead Backhand: Compressing Angles to Force Short Replies — Reference posture and contact zone.",
+    "figureCaption": "Pinning the Overhead Backhand: Compressing Angles to Force Short Replies — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Rear",
-      "x": 470,
-      "y": 82,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "conditioning",
+    "visualType": "tactical_framework",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3022,15 +3082,16 @@
     "title": "Midcourt Side-Step Interception: Low Center of Mass and Lateral Drive",
     "id": 61,
     "date": "2026-12-15",
-    "figureCaption": "Midcourt Side-Step Interception: Low Center of Mass and Lateral Drive — Reference posture and contact zone.",
+    "figureCaption": "Midcourt Side-Step Interception: Low Center of Mass and Lateral Drive — On-court reference.",
     "courtTarget": {
       "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "footwork",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3073,15 +3134,16 @@
     "title": "Low-Ceiling Pressure: Using the Flat Attacking Clear to Pin Opponents",
     "id": 62,
     "date": "2026-11-25",
-    "figureCaption": "Low-Ceiling Pressure: Using the Flat Attacking Clear to Pin Opponents — Reference posture and contact zone.",
+    "figureCaption": "Low-Ceiling Pressure: Using the Flat Attacking Clear to Pin Opponents — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3092,7 +3154,7 @@
     "readTime": "3 min read",
     "sections": [
       {
-        "body": "A low-to-high defensive setup positions the hitting elbow roughly one fist-width clear of the torso with the wrist cocked slightly upward so the racket head starts below the shuttle's expected contact height yet above knee level. Because the shuttle descends steeply at 300 km/h or more in competitive play, lifting from a low-set wrist through controlled forearm rotation aligns the string bed perpendicularly without requiring a downward windup. Keeping the racket tip angled slightly above horizontal on the ready stance protects both the forehand hip and the backhand chest simultaneously.",
+        "body": "A low-to-high defensive setup positions the hitting elbow roughly one fist-width clear of the torso with the wrist cocked slightly upward so the racket head starts below the shuttle's expected contact height yet above knee level. Because the shuttle descends steeply at 240+ km/h or more in competitive play, lifting from a low-set wrist through controlled forearm rotation aligns the string bed perpendicularly without requiring a downward windup. Keeping the racket tip angled slightly above horizontal on the ready stance protects both the forehand hip and the backhand chest simultaneously.",
         "bullets": [
           "Hold the racket face at chest-to-navel height in front of your lead hip, never resting it down beside your thigh between shots.",
           "Maintain a relaxed V-grip pressure at 3 out of 10 until milliseconds before impact, then squeeze the bottom three fingers into the handle.",
@@ -3124,15 +3186,16 @@
     "title": "Low-to-High Racket Preparation: Eliminating Defensive Lag Before Impact",
     "id": 63,
     "date": "2026-11-05",
-    "figureCaption": "Low-to-High Racket Preparation: Eliminating Defensive Lag Before Impact — Reference posture and contact zone.",
+    "figureCaption": "Low-to-High Racket Preparation: Eliminating Defensive Lag Before Impact — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3175,15 +3238,16 @@
     "title": "Cross-Court Net Interception: Timing Angles and Footwork at the Tape",
     "id": 64,
     "date": "2026-10-16",
-    "figureCaption": "Cross-Court Net Interception: Timing Angles and Footwork at the Tape — Reference posture and contact zone.",
+    "figureCaption": "Cross-Court Net Interception: Timing Angles and Footwork at the Tape — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Net",
-      "x": 445,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3200,7 +3264,7 @@
           "Slide diagonally forward with your racket head elevated at eye level, using compact thumb-up backhand and short forehand taps to cut off cross-court blocks.",
           "Maintain a shoulder-width base and upright spine in the rear court so you can follow a smash immediately with a forward recovery step if your partner drops back."
         ],
-        "heading": "Rhythm Disruption Principles"
+        "heading": "Front-Back Rotation Triggers"
       },
       {
         "body": "Rotation collapses when both players chase a mid-court drive, leaving the rear corners completely unprotected against a quick flick lift. Another frequent breakdown occurs when the rear player fails to follow a steep smash forward into the mid-court, forcing the front player to retreat awkwardly under a short push. Standing upright at the net with a dropped racket head also delays interception reflexes by over 150 ms.",
@@ -3209,7 +3273,7 @@
           "Avoid backing up from the net on a flat push; trust your rear partner to cover high lifts while you hold the T-line.",
           "Eliminate wide, sweeping racket backswings at the front net, which cause late contact and mid-court drive errors."
         ],
-        "heading": "Tempo Variation Patterns"
+        "heading": "Attacking Transition Rules"
       },
       {
         "body": "Training rotation triggers requires scripted multi-shot transitions where players switch rapidly between side-by-side defense and front-back attack. Use auditory or visual shuttle-height cues to build automatic partner synchronization under high rally tempo. Emphasize crisp communication only as a backup to visual shuttle reading.",
@@ -3218,7 +3282,7 @@
           "Half-Court Drive-to-Intercept Trigger: Engage in flat mid-court drives until one player forces a dipping shot, signaling their partner to sprint to the T while they drop behind.",
           "Visual-Cue Shadow Rotation: Perform 45-second shadow drills responding to a coach's hand signals indicating straight drop, cross-court drive, or high defensive lift."
         ],
-        "heading": "Pressure-Switch Drills"
+        "heading": "Pair-Rotation Drill Sets"
       }
     ],
     "slug": "doubles-front-back-rotation-triggers",
@@ -3226,15 +3290,16 @@
     "title": "Doubles Front-Back Rotation Triggers: Eliminating Mid-Court Hesitation",
     "id": 65,
     "date": "2026-09-26",
-    "figureCaption": "Doubles Front-Back Rotation Triggers: Eliminating Mid-Court Hesitation — Reference posture and contact zone.",
+    "figureCaption": "Doubles Front-Back Rotation Triggers: Eliminating Mid-Court Hesitation — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "conditioning",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3276,15 +3341,16 @@
     "title": "Net-to-Back Transition Speed: Braking the Lunge into Rear-Court Acceleration",
     "id": 66,
     "date": "2026-12-14",
-    "figureCaption": "Net-to-Back Transition Speed: Braking the Lunge into Rear-Court Acceleration — Reference posture and contact zone.",
+    "figureCaption": "Net-to-Back Transition Speed: Braking the Lunge into Rear-Court Acceleration — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "footwork",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3326,15 +3392,16 @@
     "title": "Sustaining the Wave: Doubles Rear-Court Rotation Under Attacking Pressure",
     "id": 67,
     "date": "2026-11-24",
-    "figureCaption": "Sustaining the Wave: Doubles Rear-Court Rotation Under Attacking Pressure — Reference posture and contact zone.",
+    "figureCaption": "Sustaining the Wave: Doubles Rear-Court Rotation Under Attacking Pressure — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "attack",
+    "visualType": "flat_drive",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -3376,15 +3443,16 @@
     "title": "Defending Midcourt Heat: Eliminating Backswing Lag in 20 Centimeters",
     "id": 68,
     "date": "2026-11-04",
-    "figureCaption": "Defending Midcourt Heat: Eliminating Backswing Lag in 20 Centimeters — Reference posture and contact zone.",
+    "figureCaption": "Defending Midcourt Heat: Eliminating Backswing Lag in 20 Centimeters — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3426,15 +3494,16 @@
     "title": "Tape-High Readiness: Why Racket Head Elevation Dictates Front-Court Dominance",
     "id": 69,
     "date": "2026-10-15",
-    "figureCaption": "Tape-High Readiness: Why Racket Head Elevation Dictates Front-Court Dominance — Reference posture and contact zone.",
+    "figureCaption": "Tape-High Readiness: Why Racket Head Elevation Dictates Front-Court Dominance — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3476,15 +3545,16 @@
     "title": "Asymmetric Dominance: Mixed Doubles T-Control & Rear-Channel Coverage",
     "id": 70,
     "date": "2026-09-25",
-    "figureCaption": "Asymmetric Dominance: Mixed Doubles T-Control & Rear-Channel Coverage — Reference posture and contact zone.",
+    "figureCaption": "Asymmetric Dominance: Mixed Doubles T-Control & Rear-Channel Coverage — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "conditioning",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3523,15 +3593,16 @@
     "title": "Back-to-Net Follow-Up: Converting Rear-Court Pressure into Front-Court Control",
     "id": 71,
     "date": "2026-12-13",
-    "figureCaption": "Back-to-Net Follow-Up: Converting Rear-Court Pressure into Front-Court Control — Reference posture and contact zone.",
+    "figureCaption": "Back-to-Net Follow-Up: Converting Rear-Court Pressure into Front-Court Control — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 215
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "footwork",
+    "visualType": "defensive_block",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3570,15 +3641,16 @@
     "title": "Jamming the Defense: Targeting the Hip and Racket Shoulder",
     "id": 72,
     "date": "2026-11-23",
-    "figureCaption": "Jamming the Defense: Targeting the Hip and Racket Shoulder — Reference posture and contact zone.",
+    "figureCaption": "Jamming the Defense: Targeting the Hip and Racket Shoulder — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 225
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "attack",
+    "visualType": "defensive_block",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3617,15 +3689,16 @@
     "title": "Countering Fast Net Kills: Shield Posture and Reflex Deflection at the Front Court",
     "id": 73,
     "date": "2026-11-03",
-    "figureCaption": "Countering Fast Net Kills: Shield Posture and Reflex Deflection at the Front Court — Reference posture and contact zone.",
+    "figureCaption": "Countering Fast Net Kills: Shield Posture and Reflex Deflection at the Front Court — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "defense",
+    "visualType": "flat_drive",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3664,15 +3737,16 @@
     "title": "Deadening the Cork: Finger Suspension Over Stiff-Wrist Net Shots",
     "id": 74,
     "date": "2026-10-14",
-    "figureCaption": "Deadening the Cork: Finger Suspension Over Stiff-Wrist Net Shots — Reference posture and contact zone.",
+    "figureCaption": "Deadening the Cork: Finger Suspension Over Stiff-Wrist Net Shots — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3699,7 +3773,7 @@
       {
         "body": "Drift adaptation drills train immediate sensory recalibration across changing ends and lateral air currents. Using floor targets inside the baseline builds visual discipline under match pressure. Switch ends frequently during training to mimic tournament conditions.",
         "bullets": [
-          "Drift-Side vs. Against-Drift Length Calibration: Hit 20 consecutive rear-court clears from each end toward floor cones placed 40 cm inside the baseline to dial in feel for both wind directions.",
+          "Drift-Side vs. Against-Drift Length Calibration: Hit 8 to 10 consecutive rear-court clears from each end toward floor cones placed 40 cm inside the baseline to dial in feel for both wind directions.",
           "Crosswind Net-Tumble Margin Drill: Practice cross-court spinning net shots against lateral court airflow, aiming exclusively for a 20 cm target zone inside the sidelines.",
           "Alternating-End 21-Point Pressure Games: Play conditioned 21-point games switching sides at the 11-point interval so drift adjustments stay automatic."
         ],
@@ -3711,15 +3785,16 @@
     "title": "Wind & Drift Adaptation in Halls: Dialing in Trajectory & Baseline Margins",
     "id": 75,
     "date": "2026-09-24",
-    "figureCaption": "Wind & Drift Adaptation in Halls: Dialing in Trajectory & Baseline Margins — Reference posture and contact zone.",
+    "figureCaption": "Wind & Drift Adaptation in Halls: Dialing in Trajectory & Baseline Margins — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
-      "x": 300,
-      "y": 210,
-      "originX": 300,
-      "originY": 210
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "conditioning",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3762,15 +3837,16 @@
     "title": "Doubles Front-Player Micro-Steps: Continuous Pre-Tension Inside the Front Service Court",
     "id": 76,
     "date": "2026-12-12",
-    "figureCaption": "Doubles Front-Player Micro-Steps: Continuous Pre-Tension Inside the Front Service Court — Reference posture and contact zone.",
+    "figureCaption": "Doubles Front-Player Micro-Steps: Continuous Pre-Tension Inside the Front Service Court — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "footwork",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3813,15 +3889,16 @@
     "title": "Cutting Speed on Contact: Biomechanics of the Slice Drop Deceleration",
     "id": 77,
     "date": "2026-11-22",
-    "figureCaption": "Cutting Speed on Contact: Biomechanics of the Slice Drop Deceleration — Reference posture and contact zone.",
+    "figureCaption": "Cutting Speed on Contact: Biomechanics of the Slice Drop Deceleration — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3854,7 +3931,7 @@
         "bullets": [
           "Execute Corner-Escape Multi-Feeds: sprint forward to tap a tight net drop, then recover late to a steep flat lift deep in either rear corner and hit a high clear landing within 60 centimeters of the back boundary for 3 sets of 12.",
           "Drill Deep Backhand High-Arc Clears: start from the center base on a delayed cue, lunge deep to the backhand corner, and clear strictly high and straight past the doubles service line for 15 consecutive reps.",
-          "Run Height-Ceiling Target Clears: string a visual marker 4 meters above the net or aim above the gym rafters' midpoint to calibrate steep upward flight on 20 consecutive pressured clears."
+          "Run Height-Ceiling Target Clears: string a visual marker 4 meters above the net or aim above the gym rafters' midpoint to calibrate steep upward flight on 8 to 10 consecutive pressured clears."
         ],
         "heading": "Concrete Court Drills for High-Clear Escapes"
       }
@@ -3864,15 +3941,16 @@
     "title": "Escaping Rear-Court Pressure with High Clears",
     "id": 78,
     "date": "2026-11-02",
-    "figureCaption": "Escaping Rear-Court Pressure with High Clears — Reference posture and contact zone.",
+    "figureCaption": "Escaping Rear-Court Pressure with High Clears — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 225
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "defense",
+    "visualType": "defensive_lift",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3915,15 +3993,16 @@
     "title": "The Deceptive Backhand Net Cross: Disguising Straight-to-Cross Release",
     "id": 79,
     "date": "2026-10-13",
-    "figureCaption": "The Deceptive Backhand Net Cross: Disguising Straight-to-Cross Release — Reference posture and contact zone.",
+    "figureCaption": "The Deceptive Backhand Net Cross: Disguising Straight-to-Cross Release — On-court reference.",
     "courtTarget": {
-      "zone": "Backhand Net",
-      "x": 445,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3940,7 +4019,7 @@
           "Use subtle wrist deceleration and diagonal slicing across the cork to take pace off fast clears without altering backswing speed.",
           "Shift between high-arc resets and flat body drives within the same rally to disrupt an opponent's preferred hitting cadence."
         ],
-        "heading": "Post-Error Momentum Control"
+        "heading": "Breaking Opponent Rhythm"
       },
       {
         "body": "Attempting rhythm changes while off-balance typically produces loose mid-court floaters rather than true deception. Accelerating rally pace indiscriminately against an elite flat-drive counter-attacker simply feeds their strength. Likewise, rushing your own service routine when your opponent is in control compounds their momentum instead of interrupting it.",
@@ -3949,7 +4028,7 @@
           "Avoid matching rapid-fire flat drives with a faster counter-puncher; insert a slow straight block or high lift to reset tempo.",
           "Do not let an opponent dictate pre-serve cadence; take consistent, deliberate breathing steps before returning to the service mark."
         ],
-        "heading": "Scoreboard Reset Habits"
+        "heading": "Disrupting Tempo & Contact Height"
       },
       {
         "body": "Drills for breaking rhythm sharpen your ability to disguise pace shifts without compromising footwork stability. Training both deceptive shuttle delivery and intentional tempo resets ensures you control match cadence under pressure. Keep preparation cues uniform across all variations.",
@@ -3958,7 +4037,7 @@
           "Fast-Drive to Slow-Slice Pace Switch: Exchange 6 fast flat mid-court drives before abruptly cushioning a tight straight block to force an awkward forward lunge.",
           "Tempo-Control Simulation Games: Play 21-point conditioned games where you must deliberately insert at least two high defensive clears or slow net tumbles every five shots to break flat rally momentum."
         ],
-        "heading": "High-Pressure Rally Drills"
+        "heading": "Pace-Change Match Drills"
       }
     ],
     "slug": "breaking-opponent-rhythm",
@@ -3966,15 +4045,16 @@
     "title": "Breaking Opponent Rhythm: Pace Manipulation & Predictive Disruption",
     "id": 80,
     "date": "2026-09-23",
-    "figureCaption": "Breaking Opponent Rhythm: Pace Manipulation & Predictive Disruption — Reference posture and contact zone.",
+    "figureCaption": "Breaking Opponent Rhythm: Pace Manipulation & Predictive Disruption — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
-      "x": 300,
-      "y": 210,
-      "originX": 300,
-      "originY": 210
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "conditioning",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4017,15 +4097,16 @@
     "title": "Singles vs. Doubles Base Positioning: Spatial Geometry and Recovery Efficiency",
     "id": 81,
     "date": "2026-12-11",
-    "figureCaption": "Singles vs. Doubles Base Positioning: Spatial Geometry and Recovery Efficiency — Reference posture and contact zone.",
+    "figureCaption": "Singles vs. Doubles Base Positioning: Spatial Geometry and Recovery Efficiency — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4068,15 +4149,16 @@
     "title": "Freezing the Straight Defender: The Reverse-Slice Cross-Court Drop",
     "id": 82,
     "date": "2026-11-21",
-    "figureCaption": "Freezing the Straight Defender: The Reverse-Slice Cross-Court Drop — Reference posture and contact zone.",
+    "figureCaption": "Freezing the Straight Defender: The Reverse-Slice Cross-Court Drop — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Rear",
-      "x": 130,
-      "y": 82,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 165,
+      "y": 140,
+      "originX": 240,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "attack",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4119,15 +4201,16 @@
     "title": "Scrambling Dive-and-Recover Basics: Safe Mechanics and Second-Shot Survival",
     "id": 83,
     "date": "2026-11-01",
-    "figureCaption": "Scrambling Dive-and-Recover Basics: Safe Mechanics and Second-Shot Survival — Reference posture and contact zone.",
+    "figureCaption": "Scrambling Dive-and-Recover Basics: Safe Mechanics and Second-Shot Survival — On-court reference.",
     "courtTarget": {
       "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "defense",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4170,15 +4253,16 @@
     "title": "Read the Throat, Not the Eyes: Pre-Impact Visual Cueing at the Net",
     "id": 84,
     "date": "2026-10-12",
-    "figureCaption": "Read the Throat, Not the Eyes: Pre-Impact Visual Cueing at the Net — Reference posture and contact zone.",
+    "figureCaption": "Read the Throat, Not the Eyes: Pre-Impact Visual Cueing at the Net — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -4221,15 +4305,16 @@
     "title": "Momentum Management After Errors: Physiological Resets & Error-Streak Containment",
     "id": 85,
     "date": "2026-09-22",
-    "figureCaption": "Momentum Management After Errors: Physiological Resets & Error-Streak Containment — Reference posture and contact zone.",
+    "figureCaption": "Momentum Management After Errors: Physiological Resets & Error-Streak Containment — On-court reference.",
     "courtTarget": {
       "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "conditioning",
+    "visualType": "flat_drive",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4271,15 +4356,16 @@
     "title": "Under 150ms Split-Steps: Training Achilles Stiffness for Instant Rebound",
     "id": 86,
     "date": "2026-12-10",
-    "figureCaption": "Under 150ms Split-Steps: Training Achilles Stiffness for Instant Rebound — Reference posture and contact zone.",
+    "figureCaption": "Under 150ms Split-Steps: Training Achilles Stiffness for Instant Rebound — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "footwork",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4321,15 +4407,16 @@
     "title": "Apex Contact: Timing the Shuttle at the Highest Possible Point",
     "id": 87,
     "date": "2026-11-20",
-    "figureCaption": "Apex Contact: Timing the Shuttle at the Highest Possible Point — Reference posture and contact zone.",
+    "figureCaption": "Apex Contact: Timing the Shuttle at the Highest Possible Point — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "attack",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4371,15 +4458,16 @@
     "title": "Staying Calm on Match Point Defense",
     "id": 88,
     "date": "2026-10-31",
-    "figureCaption": "Staying Calm on Match Point Defense — Reference posture and contact zone.",
+    "figureCaption": "Staying Calm on Match Point Defense — On-court reference.",
     "courtTarget": {
       "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "defense",
+    "visualType": "flat_drive",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4409,7 +4497,7 @@
       {
         "body": "Training 3rd-shot quality requires repeating realistic 1st-to-4th shot sequences rather than isolated net shots. By scoring points based on whether your pair earns a downward 5th-shot smash opportunity, you reinforce disciplined 3rd-shot height and placement under pressure. Keep rotations brisk to replicate match tempo.",
         "bullets": [
-          "Run Serve-Plus-One Target Sequences: Serve low, step immediately to the T, and play 20 consecutive 3rd shots off randomized returns (tight drop, flat drive, or body push) aiming to force a lift past midcourt.",
+          "Run Serve-Plus-One Target Sequences: Serve low, step immediately to the T, and play 8 to 10 consecutive 3rd shots off randomized returns (tight drop, flat drive, or body push) aiming to force a lift past midcourt.",
           "Play 4-Shot Attack Lock: Play live doubles games starting with a mandatory low serve where the serving pair scores 2 points if their 3rd shot forces an upward lift that the rear partner puts away on shot 5.",
           "Drill Low-Contact Recovery 3rds: Have a feeder play aggressive downward net returns off your serve, forcing you to absorb pace below the tape with a tight counter-drop before immediately resetting high."
         ],
@@ -4421,15 +4509,16 @@
     "title": "Engineering the Doubles 3rd Shot: Securing the Attack After the Serve",
     "id": 89,
     "date": "2026-10-11",
-    "figureCaption": "Engineering the Doubles 3rd Shot: Securing the Attack After the Serve — Reference posture and contact zone.",
+    "figureCaption": "Engineering the Doubles 3rd Shot: Securing the Attack After the Serve — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
+      "zone": "Opponent Deep Baseline",
+      "x": 455,
+      "y": 55,
       "originX": 300,
-      "originY": 215
+      "originY": 225,
+      "originLabel": "DEFENSIVE BASE"
     },
-    "visualType": "net",
+    "visualType": "defensive_lift",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4471,15 +4560,16 @@
     "title": "Two-Minute Reconnaissance: Scouting Opponent Flaws During Knock-Up",
     "id": 90,
     "date": "2026-09-21",
-    "figureCaption": "Two-Minute Reconnaissance: Scouting Opponent Flaws During Knock-Up — Reference posture and contact zone.",
+    "figureCaption": "Two-Minute Reconnaissance: Scouting Opponent Flaws During Knock-Up — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Service Target Zone",
+      "x": 275,
+      "y": 48,
+      "originX": 235,
+      "originY": 220,
+      "originLabel": "SERVICE BOX T"
     },
-    "visualType": "conditioning",
+    "visualType": "net_tumbling",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4518,15 +4608,16 @@
     "title": "Avoiding Flat-Footed Landings: Forefoot Readiness and Eccentric Heel Control",
     "id": 91,
     "date": "2026-12-09",
-    "figureCaption": "Avoiding Flat-Footed Landings: Forefoot Readiness and Eccentric Heel Control — Reference posture and contact zone.",
+    "figureCaption": "Avoiding Flat-Footed Landings: Forefoot Readiness and Eccentric Heel Control — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Midcourt Channel",
+      "x": 440,
+      "y": 115,
+      "originX": 170,
+      "originY": 225,
+      "originLabel": "MIDCOURT STANCE"
     },
-    "visualType": "footwork",
+    "visualType": "flat_drive",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4565,15 +4656,16 @@
     "title": "Precision Under Power: Reducing Unforced Smash Errors in Match Play",
     "id": 92,
     "date": "2026-11-19",
-    "figureCaption": "Precision Under Power: Reducing Unforced Smash Errors in Match Play — Reference posture and contact zone.",
+    "figureCaption": "Precision Under Power: Reducing Unforced Smash Errors in Match Play — On-court reference.",
     "courtTarget": {
-      "zone": "Rear Attack Zone",
-      "x": 145,
-      "y": 88,
-      "originX": 300,
-      "originY": 215
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4600,7 +4692,7 @@
       {
         "body": "Eradicating floaters requires high-repetition target drills with explicit no-go zones marked across the midcourt floor. Placing cones or flat court strips between the front service line and rear doubles service line gives instant visual feedback on every poor defensive shot. Train rapid switching between deep rear-corner lifts and tight net-tape blocks so your hands never drift into the midcourt gray area.",
         "bullets": [
-          "Run the Dead-Zone Elimination Drill: mark the entire area between the front service line and rear doubles service line as out-of-bounds, then defend 20 consecutive smashes where every return must land either in front of the service line or behind the doubles line.",
+          "Run the Dead-Zone Elimination Drill: mark the entire area between the front service line and rear doubles service line as out-of-bounds, then defend 8 to 10 consecutive smashes where every return must land either in front of the service line or behind the doubles line.",
           "Drill Lift-or-Block Callouts: have a coach call 'Deep' or 'Tight' as the smash is struck, forcing crisp binary execution between a 5-meter high lift and a sub-30cm net block.",
           "Play Binary Defense Games in doubles where any defensive lift landing in the midcourt zone forfeits an automatic 2-point penalty."
         ],
@@ -4612,15 +4704,16 @@
     "title": "Avoiding Midcourt Floaters: Binary Shot Commitment Under Attack",
     "id": 93,
     "date": "2026-10-30",
-    "figureCaption": "Avoiding Midcourt Floaters: Binary Shot Commitment Under Attack — Reference posture and contact zone.",
+    "figureCaption": "Avoiding Midcourt Floaters: Binary Shot Commitment Under Attack — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "defense",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4659,15 +4752,16 @@
     "title": "Repeatable Tape Clearance: Replacing Net-Cord Luck with Calibrated Trajectory",
     "id": 94,
     "date": "2026-10-10",
-    "figureCaption": "Repeatable Tape Clearance: Replacing Net-Cord Luck with Calibrated Trajectory — Reference posture and contact zone.",
+    "figureCaption": "Repeatable Tape Clearance: Replacing Net-Cord Luck with Calibrated Trajectory — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4706,15 +4800,16 @@
     "title": "Pre-Match Visualization: Priming Neuromuscular Timing & Tactical Clarity",
     "id": 95,
     "date": "2026-09-20",
-    "figureCaption": "Pre-Match Visualization: Priming Neuromuscular Timing & Tactical Clarity — Reference posture and contact zone.",
+    "figureCaption": "Pre-Match Visualization: Priming Neuromuscular Timing & Tactical Clarity — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "conditioning",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4757,15 +4852,16 @@
     "title": "Rhythm Resets After Off-Balance Shots",
     "id": 96,
     "date": "2026-12-08",
-    "figureCaption": "Rhythm Resets After Off-Balance Shots — Reference posture and contact zone.",
+    "figureCaption": "Rhythm Resets After Off-Balance Shots — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
+      "zone": "Opponent Front Net",
+      "x": 165,
+      "y": 135,
       "originX": 300,
-      "originY": 225
+      "originY": 230,
+      "originLabel": "MIDCOURT DEFENSE"
     },
-    "visualType": "footwork",
+    "visualType": "defensive_block",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4797,7 +4893,7 @@
         "body": "Well-designed multi-shuttle sets pair structured feed intervals with strict accuracy channels so power and placement evolve together. Vary feed cadence and corner depth to mirror real match stress where defenders force repeated adjustments along the backline. Rest ratios should allow enough recovery to sustain clean kinetic sequencing on the next block.",
         "bullets": [
           "12-Shuttle Alternating Corner Smash: Rapidly alternate forehand-corner and around-the-head smashes off steady high feeds, resetting cleanly to mid-backcourt between every strike while targeting straight channels.",
-          "20-Shuttle Progressive Precision Set: Complete 20 consecutive smashes at a 1.8-second feed tempo while aiming exclusively into marked inner-corner and body zones, tracking successful hits per bucket.",
+          "20-Shuttle Progressive Precision Set: Complete 8 to 10 consecutive smashes at a 1.8-second feed tempo while aiming exclusively into marked inner-corner and body zones, tracking successful hits per bucket.",
           "Variable-Tempo Smash-and-Drop Bucket: Have a feeder mix high slow lifts and fast flat lifts across 15 shuttles while you execute full smashes on balanced feeds and controlled slices on rushed feeds."
         ],
         "heading": "Concrete Court Drills for Multi-Shuttle Consistency"
@@ -4808,15 +4904,16 @@
     "title": "Repeatable Firepower: Multi-Shuttle Training for Smash Consistency",
     "id": 97,
     "date": "2026-11-18",
-    "figureCaption": "Repeatable Firepower: Multi-Shuttle Training for Smash Consistency — Reference posture and contact zone.",
+    "figureCaption": "Repeatable Firepower: Multi-Shuttle Training for Smash Consistency — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 450,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "attack",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4859,15 +4956,16 @@
     "title": "Ending Midline Collisions: Doubles Seam Ownership & One-Syllable Calls",
     "id": 98,
     "date": "2026-10-29",
-    "figureCaption": "Ending Midline Collisions: Doubles Seam Ownership & One-Syllable Calls — Reference posture and contact zone.",
+    "figureCaption": "Ending Midline Collisions: Doubles Seam Ownership & One-Syllable Calls — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 300,
-      "y": 145,
-      "originX": 300,
-      "originY": 225
+      "zone": "Opponent Attack Zone",
+      "x": 150,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR OVERHEAD"
     },
-    "visualType": "defense",
+    "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4910,15 +5008,16 @@
     "title": "Rapid Net-Kill Mechanics: Shortening Reaction Time on Loose Replies",
     "id": 99,
     "date": "2026-10-09",
-    "figureCaption": "Rapid Net-Kill Mechanics: Shortening Reaction Time on Loose Replies — Reference posture and contact zone.",
+    "figureCaption": "Rapid Net-Kill Mechanics: Shortening Reaction Time on Loose Replies — On-court reference.",
     "courtTarget": {
-      "zone": "Forehand Net",
-      "x": 155,
-      "y": 225,
-      "originX": 300,
-      "originY": 215
+      "zone": "Front Net Zone",
+      "x": 435,
+      "y": 140,
+      "originX": 360,
+      "originY": 185,
+      "originLabel": "FRONT COURT T"
     },
-    "visualType": "net",
+    "visualType": "net_tumbling",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4961,15 +5060,16 @@
     "title": "The 48-Hour Diagnostic: Post-Match Video Review That Fixes Root Causes",
     "id": 100,
     "date": "2026-09-19",
-    "figureCaption": "The 48-Hour Diagnostic: Post-Match Video Review That Fixes Root Causes — Reference posture and contact zone.",
+    "figureCaption": "The 48-Hour Diagnostic: Post-Match Video Review That Fixes Root Causes — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Base Hub",
+      "zone": "6-Point Court Hub",
       "x": 300,
-      "y": 210,
+      "y": 225,
       "originX": 300,
-      "originY": 210
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "conditioning",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"

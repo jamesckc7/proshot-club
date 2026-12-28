@@ -23,25 +23,26 @@ const pagination = document.getElementById("pagination");
 const searchInput = document.getElementById("searchInput");
 
 function buildCourtDiagramSvg(post) {
-  const ct = post.courtTarget || { zone: "Target Zone", x: 145, y: 88, originX: 300, originY: 215 };
-  const isBaseHub = ct.zone === "6-Point Base Hub";
+  const ct = post.courtTarget || { zone: "Target Zone", x: 165, y: 135, originX: 300, originY: 225, originLabel: "READY STANCE" };
+  const isBaseHub = ct.zone === "6-Point Court Hub";
+  const originLabel = ct.originLabel || "PLAYER POSITION";
 
   const vectors = isBaseHub
     ? `
-      <line x1="300" y1="210" x2="155" y2="225" stroke="#3e6ae1" stroke-width="2" stroke-dasharray="5 3"/>
-      <line x1="300" y1="210" x2="445" y2="225" stroke="#3e6ae1" stroke-width="2" stroke-dasharray="5 3"/>
-      <line x1="300" y1="210" x2="135" y2="85" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 3"/>
-      <line x1="300" y1="210" x2="465" y2="85" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 3"/>
+      <line x1="300" y1="225" x2="155" y2="178" stroke="#3e6ae1" stroke-width="2" stroke-dasharray="5 3"/>
+      <line x1="300" y1="225" x2="445" y2="178" stroke="#3e6ae1" stroke-width="2" stroke-dasharray="5 3"/>
+      <line x1="300" y1="225" x2="135" y2="272" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 3"/>
+      <line x1="300" y1="225" x2="465" y2="272" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 3"/>
     `
     : `
       <line x1="${ct.originX}" y1="${ct.originY}" x2="${ct.x}" y2="${ct.y}" stroke="#3e6ae1" stroke-width="2.5" stroke-dasharray="5 3"/>
       <circle cx="${ct.x}" cy="${ct.y}" r="14" fill="rgba(62,106,225,0.28)" stroke="#3e6ae1" stroke-width="2"/>
       <circle cx="${ct.x}" cy="${ct.y}" r="4" fill="#ffffff"/>
-      <text x="${ct.x}" y="${ct.y - 20}" fill="#93c5fd" font-size="11" text-anchor="middle" font-family="sans-serif">${ct.zone}</text>
+      <text x="${ct.x}" y="${ct.y - 18}" fill="#93c5fd" font-size="11" text-anchor="middle" font-family="sans-serif">${ct.zone}</text>
     `;
 
   return `
-    <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Court footwork and target zone schematic">
+    <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Court position and target zone schematic">
       <rect width="600" height="320" fill="#070a0f"/>
       <rect x="60" y="30" width="480" height="260" fill="#0b1119" stroke="#334155" stroke-width="2"/>
       <rect x="92" y="30" width="416" height="260" fill="none" stroke="#475569" stroke-width="1.5"/>
@@ -51,7 +52,7 @@ function buildCourtDiagramSvg(post) {
       <line x1="300" y1="30" x2="300" y2="115" stroke="#334155" stroke-width="1.2"/>
       <line x1="300" y1="205" x2="300" y2="290" stroke="#334155" stroke-width="1.2"/>
       <circle cx="${ct.originX}" cy="${ct.originY}" r="8" fill="#ffffff"/>
-      <text x="${ct.originX}" y="${ct.originY + 24}" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">BASE / SPLIT STEP</text>
+      <text x="${ct.originX}" y="${ct.originY + 22}" fill="#9ca3af" font-size="10" text-anchor="middle" font-family="monospace">${originLabel}</text>
       ${vectors}
       <text x="72" y="50" fill="#64748b" font-size="10" font-family="monospace">COURT SPEC: 13.4M x 6.1M | TARGET: ${ct.zone.toUpperCase()}</text>
     </svg>
@@ -59,10 +60,10 @@ function buildCourtDiagramSvg(post) {
 }
 
 function buildSecondaryDiagramSvg(post) {
-  const vt = post.visualType || "attack";
-  if (vt === "conditioning") {
+  const vt = post.visualType || "smash_steep";
+  if (vt === "conditioning_intervals") {
     return `
-      <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interval court load and recovery profile">
+      <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Court interval work-to-rest profile">
         <rect width="600" height="250" fill="#070a0f"/>
         <line x1="60" y1="205" x2="550" y2="205" stroke="#334155" stroke-width="2"/>
         <rect x="90" y="65" width="48" height="140" fill="#3e6ae1"/>
@@ -71,27 +72,44 @@ function buildSecondaryDiagramSvg(post) {
         <rect x="315" y="135" width="48" height="70" fill="#1e293b"/>
         <rect x="390" y="50" width="48" height="155" fill="#60a5fa"/>
         <rect x="465" y="140" width="48" height="65" fill="#1e293b"/>
-        <text x="114" y="55" fill="#93c5fd" font-size="10" text-anchor="middle" font-family="monospace">WORK</text>
-        <text x="189" y="125" fill="#94a3b8" font-size="10" text-anchor="middle" font-family="monospace">REST</text>
-        <text x="264" y="45" fill="#93c5fd" font-size="10" text-anchor="middle" font-family="monospace">WORK</text>
-        <text x="339" y="125" fill="#94a3b8" font-size="10" text-anchor="middle" font-family="monospace">REST</text>
-        <text x="414" y="40" fill="#ffffff" font-size="10" text-anchor="middle" font-family="monospace">PEAK</text>
-        <text x="305" y="230" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="monospace">ALACTIC WORK-TO-REST INTERVALS | 1:2 TO 1:3 RATIO</text>
+        <text x="305" y="230" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="monospace">COURT INTERVAL LOAD &amp; RECOVERY PROFILE</text>
+      </svg>
+    `;
+  }
+  if (vt === "footwork_mechanics" || vt === "tactical_framework") {
+    const secs = (post.sections || []).slice(0, 3);
+    const boxes = secs.map((s, idx) => {
+      const x = 32 + idx * 184;
+      const head = s.heading.slice(0, 22);
+      return `
+        <rect x="${x}" y="68" width="168" height="115" fill="#0b1119" stroke="${idx === 1 ? "#3e6ae1" : "#334155"}"/>
+        <text x="${x + 84}" y="98" fill="#60a5fa" font-size="10" font-weight="700" text-anchor="middle" font-family="monospace">PHASE 0${idx + 1}</text>
+        <text x="${x + 84}" y="132" fill="#ffffff" font-size="11" font-weight="600" text-anchor="middle" font-family="sans-serif">${head}</text>
+      `;
+    }).join("");
+    return `
+      <svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${post.title} execution phases">
+        <rect width="600" height="230" fill="#070a0f"/>
+        <text x="32" y="38" fill="#9ca3af" font-size="11" font-family="monospace">${post.category.toUpperCase()} | EXECUTION SEQUENCE</text>
+        ${boxes}
       </svg>
     `;
   }
 
-  let pathD = "M 70 105 Q 300 35 520 205";
-  let label = "ATTACKING STEEPNESS PROFILE";
-  if (vt === "defense") {
-    pathD = "M 110 205 Q 310 20 535 72";
-    label = "DEFENSIVE LIFT & RESET ARC";
-  } else if (vt === "net") {
-    pathD = "M 210 175 Q 300 105 385 185";
+  let pathD = "M 90 55 L 300 112 L 495 205";
+  let label = "STEEP DOWNWARD SMASH ANGLE";
+  if (vt === "defensive_block") {
+    pathD = "M 120 180 Q 250 112 360 175";
+    label = "MIDCOURT SOFT BLOCK: TIGHT OVER 1.524M TAPE";
+  } else if (vt === "defensive_lift") {
+    pathD = "M 110 200 Q 310 20 535 72";
+    label = "HIGH DEFENSIVE LIFT & RESET ARC";
+  } else if (vt === "net_tumbling") {
+    pathD = "M 215 170 Q 300 108 380 180";
     label = "TIGHT TUMBLING NET CLEARANCE";
-  } else if (vt === "footwork") {
-    pathD = "M 95 190 Q 300 115 495 155";
-    label = "SPLIT-STEP TO CONTACT WINDOW";
+  } else if (vt === "flat_drive") {
+    pathD = "M 120 145 Q 300 112 490 142";
+    label = "FLAT COUNTER-DRIVE TRAJECTORY";
   }
 
   return `
@@ -102,14 +120,14 @@ function buildSecondaryDiagramSvg(post) {
       <rect x="295" y="120" width="10" height="8" fill="#ffffff"/>
       <path d="${pathD}" fill="none" stroke="#3e6ae1" stroke-width="3"/>
       <circle cx="300" cy="120" r="4" fill="#60a5fa"/>
-      <text x="300" y="238" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="monospace">NET HEIGHT: 1.524M CENTER | ${label}</text>
+      <text x="300" y="238" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="monospace">NET: 1.524M CENTER | ${label}</text>
     </svg>
   `;
 }
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20261228v9");
+    const res = await fetch("data/posts.json?v=20261228v10");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
@@ -283,8 +301,10 @@ function renderReader(slug) {
   `;
 
   const secondCaption =
-    post.visualType === "conditioning"
-      ? "Figure 3: Alactic work-to-rest interval load profile."
+    post.visualType === "conditioning_intervals"
+      ? "Figure 3: Court interval work-to-rest load profile."
+      : post.visualType === "footwork_mechanics" || post.visualType === "tactical_framework"
+      ? `Figure 3: ${post.title} — Execution sequence.`
       : "Figure 3: Shuttle trajectory and net clearance profile.";
 
   const secondaryFigure = `
