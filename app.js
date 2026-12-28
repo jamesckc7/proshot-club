@@ -127,7 +127,7 @@ function buildSecondaryDiagramSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20261228v12");
+    const res = await fetch("data/posts.json?v=20261228v13");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
@@ -189,11 +189,14 @@ function renderList() {
   let gridPosts = filtered;
   if (currentPage === 1 && !searchQuery.trim() && filtered.length > 0) {
     const lead = filtered[0];
-    const leadPhoto = lead.photoUrl || CATEGORY_PHOTOS[lead.category] || "assets/hero-court.jpg";
+    const leadPhoto = lead.photoUrl || "";
+    const leadVisual = leadPhoto
+      ? `<img src="${leadPhoto}" alt="${lead.title}" referrerpolicy="no-referrer" />`
+      : `<div style="background:#070a0f;min-height:200px;display:grid;place-items:center;">${buildCourtDiagramSvg(lead)}</div>`;
     gridPosts = filtered.slice(1);
     featuredSlot.innerHTML = `
       <a class="featured-card" href="posts/${lead.slug}.html">
-        <img src="${leadPhoto}" alt="${lead.title}" referrerpolicy="no-referrer" />
+        ${leadVisual}
         <div class="featured-content">
           <span class="featured-tag">Featured Brief &bull; ${lead.category} &bull; ${lead.date}</span>
           <h2>${lead.title}</h2>
@@ -217,9 +220,9 @@ function renderList() {
   } else {
     postGrid.innerHTML = pageItems
       .map((post, idx) => {
-        const photo = post.photoUrl || CATEGORY_PHOTOS[post.category] || "assets/hero-court.jpg";
+        const photo = post.photoUrl || "";
         const visual =
-          post.cardVisual === "svg"
+          !photo || post.cardVisual === "svg"
             ? `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildCourtDiagramSvg(post)}</div>`
             : `<img src="${photo}" alt="${post.title}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
         return `
@@ -272,7 +275,7 @@ function renderReader(slug) {
     return;
   }
   const post = allPosts[index];
-  const photo = post.photoUrl || CATEGORY_PHOTOS[post.category] || "assets/hero-court.jpg";
+  const photo = post.photoUrl || "";
   const credit = post.photoCredit ? ` (${post.photoCredit})` : "";
   const cap1 = post.figureCaption || `${post.category} — On-court posture and contact reference.`;
 
@@ -286,12 +289,9 @@ function renderReader(slug) {
   document.getElementById("readerTitle").textContent = post.title;
   document.getElementById("readerExcerpt").textContent = post.excerpt;
 
-  const photoFigure = `
-    <figure class="visual-figure">
-      <img src="${photo}" alt="${post.title} — on-court reference" referrerpolicy="no-referrer" />
-      <figcaption>Figure 1: ${cap1}${credit}</figcaption>
-    </figure>
-  `;
+  const photoFigure = photo
+    ? `<figure class="visual-figure"><img src="${photo}" alt="${post.title} — on-court reference" referrerpolicy="no-referrer" /><figcaption>Figure 1: ${cap1}${credit}</figcaption></figure>`
+    : "";
 
   const courtFigure = `
     <figure class="visual-figure">

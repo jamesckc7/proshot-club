@@ -109,7 +109,7 @@
     "readTime": "3 min read",
     "sections": [
       {
-        "body": "Effective smash defense begins with a hybrid backhand-leaning neutral grip where the thumb rests diagonally across the wide bevel and adjacent chamfer rather than flat behind the handle. Keeping the palm separated from the grip by a small gap enables rapid pronation for forehand reaches and instant supination with thumb-press leverage on the backhand side. Tension in the ulnar three fingers locks the wrist and kills racket-head maneuverability, so grip pressure should hover around three out of ten until the final milliseconds before impact.",
+        "body": "Effective smash defense begins with a hybrid backhand-leaning neutral grip where the thumb rests diagonally across the wide bevel and adjacent chamfer rather than flat behind the handle. Keeping the palm separated from the grip by a small gap enables rapid pronation for forehand reaches and instant supination with thumb-press mechanical advantage on the backhand side. Tension in the ulnar three fingers locks the wrist and kills racket-head maneuverability, so grip pressure should hover around three out of ten until the final milliseconds before impact.",
         "bullets": [
           "Position the V-crease between thumb and index finger slightly left of the top bevel (for right-handers) to bias coverage toward the vulnerable chest and backhand hip while retaining a quick roll to the forehand.",
           "Maintain a subtle air pocket between the base of the palm and the handle butt so the fingers—not the shoulder—drive small angle adjustments.",
@@ -122,7 +122,7 @@
         "bullets": [
           "Audit your ready grip between rallies by checking whether the racket face sits at a natural 30-to-45-degree angle rather than facing straight upward like a frying pan.",
           "Eliminate pre-contact forearm clenching by wiggling the fingers lightly during the opponent's preparation phase before locking into the split step.",
-          "Avoid sliding the hand up onto the shaft cone for flat defense; keep the pinky near the butt-cap flair to preserve leverage for deep defensive lifts."
+          "Avoid sliding the hand up onto the shaft cone for flat defense; keep the pinky near the butt-cap flair to preserve mechanical advantage for deep defensive lifts."
         ],
         "heading": "Common Grip Errors Under Smash Pressure"
       },
@@ -906,8 +906,8 @@
       "originLabel": "MIDCOURT DEFENSE"
     },
     "visualType": "defensive_block",
-    "photoUrl": "assets/cat-footwork.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -958,8 +958,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "assets/cat-smash.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1010,8 +1010,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "assets/cat-defense.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1062,8 +1062,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-netplay.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1114,8 +1114,8 @@
       "originLabel": "DEFENSIVE BASE"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "assets/cat-conditioning.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1166,8 +1166,8 @@
       "originLabel": "DEFENSIVE BASE"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "assets/hero-court.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1218,8 +1218,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1270,8 +1270,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1321,8 +1321,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1372,8 +1372,8 @@
       "originLabel": "DEFENSIVE BASE"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1423,8 +1423,8 @@
       "originLabel": "MIDCOURT STANCE"
     },
     "visualType": "flat_drive",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1474,8 +1474,8 @@
       "originLabel": "DEFENSIVE BASE"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1525,8 +1525,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1573,8 +1573,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1621,8 +1621,8 @@
       "originLabel": "MIDCOURT STANCE"
     },
     "visualType": "flat_drive",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1631,7 +1631,7 @@
     "readTime": "2 min read",
     "sections": [
       {
-        "body": "When an attacker aims straight at the defender's chest or hitting armpit, the critical biomechanical goal is creating separation between the torso and the shuttle's flight path. A rapid backhand-biased shield—using thumb-bevel leverage with the elbow held slightly out and forward—covers nearly 80 percent of body-line threats without requiring a full swing. Simultaneously, a tiny hop or pivot backward with the racket-side foot rotates the hitting hip slightly away, opening a clean pocket for the forearm to supinate or deflect the shuttle safely.",
+        "body": "When an attacker aims straight at the defender's chest or hitting armpit, the critical biomechanical goal is creating separation between the torso and the shuttle's flight path. A rapid backhand-biased shield—using thumb-bevel mechanical advantage with the elbow held slightly out and forward—covers nearly 80 percent of body-line threats without requiring a full swing. Simultaneously, a tiny hop or pivot backward with the racket-side foot rotates the hitting hip slightly away, opening a clean pocket for the forearm to supinate or deflect the shuttle safely.",
         "bullets": [
           "Protect your torso midline with a compact backhand hold as your default body-smash shield rather than trying to awkwardly jam a forehand across your chest.",
           "Shift your weight slightly onto the non-racket foot or execute a micro-step backward with the racket-side foot to open clearance when the shuttle tracks directly at your hitting shoulder.",
@@ -1669,8 +1669,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1717,8 +1717,8 @@
       "originLabel": "SERVICE BOX T"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1765,8 +1765,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-footwork.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1817,8 +1817,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-smash.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1869,8 +1869,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "assets/cat-defense.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1921,8 +1921,8 @@
       "originLabel": "REAR BACKHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "assets/cat-netplay.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -1973,8 +1973,8 @@
       "originLabel": "SERVICE BOX T"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "assets/cat-conditioning.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2025,8 +2025,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "assets/hero-court.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2077,13 +2077,13 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
     "category": "Attack & Smash",
-    "excerpt": "A weak backhand overhead clear stems from pulling the arm across the chest instead of rotating the forearm through supination. Build clean, deep baseline-to-baseline backhand clears using thumb-bevel leverage and high elbow lead.",
+    "excerpt": "A weak backhand overhead clear stems from pulling the arm across the chest instead of rotating the forearm through supination. Build clean, deep baseline-to-baseline backhand clears using thumb-bevel mechanical advantage and high elbow lead.",
     "readTime": "3 min read",
     "sections": [
       {
@@ -2093,7 +2093,7 @@
           "Place your thumb flat along the wide diagonal backhand bevel (rather than directly behind the flat face) so supination aligns the strings square to the rear court.",
           "Lead high with the elbow before exploding through outward forearm supination and decisive thumb-finger snap at peak reach."
         ],
-        "heading": "Supination Leverage and Bevel Alignment"
+        "heading": "Supination Use and Bevel Alignment"
       },
       {
         "body": "Players who keep their chest open to the net on deep backhands choke their rotational room, forcing a desperate wrist-flick push that dies at mid-court. Dropping the elbow below shoulder level or striking the shuttle too low beside the waist robs the upward arc needed to clear an opponent waiting at the net. Another frequent mistake is locking the thumb stiffly from the start of the run, which blocks full pronation-to-supination windup and causes bruised joints or wild sliced clears.",
@@ -2115,7 +2115,7 @@
       }
     ],
     "slug": "backhand-overhead-clear-mechanics",
-    "takeaway": "Turn your back to load the beveled thumb grip, elevate the elbow first, and snap through rapid forearm supination to send effortless clears deep to the baseline.",
+    "takeaway": "Turn your back to load the beveled thumb grip, raise the elbow first, and snap through rapid forearm supination to send effortless clears deep to the baseline.",
     "title": "Baseline-to-Baseline Backhand Clears: High Elbow and Supination Leverage",
     "id": 42,
     "date": "2026-11-29",
@@ -2129,8 +2129,8 @@
       "originLabel": "REAR BACKHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2181,8 +2181,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2233,8 +2233,8 @@
       "originLabel": "SERVICE BOX T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2285,8 +2285,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2336,8 +2336,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2387,8 +2387,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2438,8 +2438,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2489,8 +2489,8 @@
       "originLabel": "SERVICE BOX T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2540,8 +2540,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2588,8 +2588,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2636,8 +2636,8 @@
       "originLabel": "MIDCOURT DEFENSE"
     },
     "visualType": "defensive_block",
-    "photoUrl": "assets/cat-footwork.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2684,8 +2684,8 @@
       "originLabel": "MIDCOURT DEFENSE"
     },
     "visualType": "defensive_block",
-    "photoUrl": "assets/cat-smash.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2732,8 +2732,8 @@
       "originLabel": "MIDCOURT STANCE"
     },
     "visualType": "flat_drive",
-    "photoUrl": "assets/cat-defense.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2780,8 +2780,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-netplay.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2832,8 +2832,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-conditioning.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2884,8 +2884,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/hero-court.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2936,8 +2936,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -2988,8 +2988,8 @@
       "originLabel": "MIDCOURT STANCE"
     },
     "visualType": "flat_drive",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3040,8 +3040,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3092,8 +3092,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3144,8 +3144,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3196,8 +3196,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3248,8 +3248,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3300,8 +3300,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3351,8 +3351,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3402,8 +3402,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3414,7 +3414,7 @@
       {
         "body": "Under extreme time compression, defensive power cannot come from horizontal shoulder retraction behind the plane of the torso. Instead, pre-cock the wrist and supinate or pronate the forearm in a compact 15-to-25 centimeter arc directly in front of your body. By stabilizing the upper arm and firing a rapid finger-squeeze through impact, you maximize angular velocity at the racket head while keeping the contact point solidly in front of your lead shoulder. Anchor your hitting elbow forward of your ribcage so the racket head never travels behind your torso line on the windup.",
         "bullets": [
-          "Use a thumb-backed bevel grip for mid-body and backhand blocks, allowing instant leverage without rotating your whole arm.",
+          "Use a thumb-backed bevel grip for mid-body and backhand blocks, allowing instant mechanical advantage without rotating your whole arm.",
           "Decelerate the racket sharply just after contact to lock the follow-through and accelerate recovery for the next shot."
         ],
         "heading": "Biomechanics of the Compact Defensive Swing"
@@ -3453,8 +3453,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3504,8 +3504,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "assets/cat-footwork.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3555,8 +3555,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "assets/cat-smash.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3603,8 +3603,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-defense.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3651,8 +3651,8 @@
       "originLabel": "MIDCOURT DEFENSE"
     },
     "visualType": "defensive_block",
-    "photoUrl": "assets/cat-netplay.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3699,8 +3699,8 @@
       "originLabel": "MIDCOURT STANCE"
     },
     "visualType": "flat_drive",
-    "photoUrl": "assets/cat-conditioning.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3747,8 +3747,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "assets/hero-court.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3795,8 +3795,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3847,8 +3847,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3899,8 +3899,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3951,8 +3951,8 @@
       "originLabel": "DEFENSIVE BASE"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -3967,7 +3967,7 @@
           "Pivot the handle slightly toward the beveled thumb edge as you initiate the diagonal brush to keep the shuttle trajectory low.",
           "Strike the shuttle cleanly near the upper sweet spot while rotating the forearm, imparting cross-spin that keeps the shot tight to the cord."
         ],
-        "heading": "Thumb-Bevel Leverage and Supination Hold"
+        "heading": "Thumb-Bevel Use and Supination Hold"
       },
       {
         "body": "The most common tell on a deceptive backhand cross is flaring the elbow outward or turning the wrist back too early during the lunge. Dropping the racket head beneath the shuttle forces a steep upward flick that floats high enough for a midcourt interception. Aiming directly at the far sideline corner also causes frequent wide errors when brushing across a tumbling shuttle.",
@@ -4003,8 +4003,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4055,8 +4055,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4107,8 +4107,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4159,8 +4159,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4211,8 +4211,8 @@
       "originLabel": "MIDCOURT STANCE"
     },
     "visualType": "flat_drive",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4263,8 +4263,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4315,8 +4315,8 @@
       "originLabel": "COURT LOAD HUB"
     },
     "visualType": "tactical_framework",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4366,8 +4366,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-footwork.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4379,7 +4379,7 @@
         "body": "Intercepting the shuttle at maximum reach aligns ankle plantarflexion, hip rotation, shoulder internal rotation, and forearm pronation into one vertical whip. Early rear-court footwork arrival creates a brief suspension pause so your upward jump or full-extension reach peaks just as the shuttle descends into the strike zone slightly ahead of the hitting shoulder. Higher contact steepens the downward angle over the 1.524-meter centre net (1.55 m at the posts), shrinking the area where defenders can intercept comfortably while increasing safe margin over the tape. Arrive behind the shuttle early enough to execute a calm gather-and-jump rather than colliding with the drop zone mid-stride.",
         "bullets": [
           "Time the takeoff so arm extension and shoulder rotation peak slightly in front of your torso line at maximum vertical reach.",
-          "Extend the non-racket arm upward before pulling it down to elevate the hitting shoulder cleanly into the apex zone."
+          "Extend the non-racket arm upward before pulling it down to raise the hitting shoulder cleanly into the apex zone."
         ],
         "heading": "Biomechanics of Apex Reach and Vertical Kinetic Linking"
       },
@@ -4417,8 +4417,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "assets/cat-smash.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4468,8 +4468,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-defense.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4519,8 +4519,8 @@
       "originLabel": "DEFENSIVE BASE"
     },
     "visualType": "defensive_lift",
-    "photoUrl": "assets/cat-netplay.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4570,8 +4570,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/cat-conditioning.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4618,8 +4618,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "assets/hero-court.jpg",
-    "photoCredit": "ProShot Studio",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4666,8 +4666,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4714,8 +4714,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4762,8 +4762,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4810,8 +4810,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4862,8 +4862,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4914,8 +4914,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -4966,8 +4966,8 @@
       "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -5018,8 +5018,8 @@
       "originLabel": "FRONT COURT T"
     },
     "visualType": "net_tumbling",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   },
   {
@@ -5070,8 +5070,8 @@
       "originLabel": "CENTRAL BASE"
     },
     "visualType": "footwork_mechanics",
-    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
-    "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "",
+    "photoCredit": "",
     "cardVisual": "svg"
   }
 ]
