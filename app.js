@@ -54,7 +54,7 @@ function buildCourtDiagramSvg(post) {
       <circle cx="${ct.originX}" cy="${ct.originY}" r="8" fill="#ffffff"/>
       <text x="${ct.originX}" y="${ct.originY + 22}" fill="#9ca3af" font-size="10" text-anchor="middle" font-family="monospace">${originLabel}</text>
       ${vectors}
-      <text x="72" y="50" fill="#64748b" font-size="10" font-family="monospace">COURT SPEC: 13.4M x 6.1M | TARGET: ${ct.zone.toUpperCase()}</text>
+      <text x="72" y="50" fill="#64748b" font-size="10" font-family="monospace">RH PLAYER VIEW (L=BH / R=FH) | TARGET: ${ct.zone.toUpperCase()}</text>
     </svg>
   `;
 }
@@ -127,7 +127,7 @@ function buildSecondaryDiagramSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20261228v10");
+    const res = await fetch("data/posts.json?v=20261228v12");
     allPosts = await res.json();
     renderCategories();
     handleRoute();

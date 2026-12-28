@@ -91,12 +91,12 @@
     "date": "2026-12-07",
     "figureCaption": "Stop Swinging Harder: Forearm Pronation Is Where Smash Speed Lives — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "assets/cat-smash.jpg",
@@ -143,12 +143,12 @@
     "date": "2026-11-17",
     "figureCaption": "The Neutral Thumb-Bevel Hold That Covers Both Hip Smashes — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "assets/cat-defense.jpg",
@@ -298,14 +298,14 @@
     "date": "2026-12-26",
     "figureCaption": "Two Split Steps Every Match Demands — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "photo"
@@ -352,7 +352,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -400,12 +400,12 @@
     "date": "2026-11-16",
     "figureCaption": "Why Late Defense Starts Before the Smash: Forward Racket Staging — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -451,14 +451,14 @@
     "date": "2026-10-27",
     "figureCaption": "How to Keep Your Tight Net Drop Scraping the Tape Under Pressure — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -502,14 +502,14 @@
     "date": "2026-10-07",
     "figureCaption": "30-Second Shadow Bursts for Crisp Footwork When Legs Are Heavy — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "flat_drive",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -601,7 +601,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -697,7 +697,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -742,14 +742,14 @@
     "date": "2026-10-06",
     "figureCaption": "Single-Leg Stability and Knee Protection for High-Impact Lunge Braking — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "photo"
@@ -849,7 +849,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -953,7 +953,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -1002,14 +1002,14 @@
     "date": "2026-10-05",
     "figureCaption": "Decelerating 2,000°/s Smashes: Rotator Cuff Prehab for Heavy Overhead Weeks — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 450,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "smash_steep",
+    "visualType": "tactical_framework",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1210,14 +1210,14 @@
     "date": "2026-10-24",
     "figureCaption": "Late Hold-and-Flick Deception at the Net — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1262,14 +1262,14 @@
     "date": "2026-10-04",
     "figureCaption": "Wrist and Forearm Endurance: Sustaining Late-Match Racket-Head Speed — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "flat_drive",
+    "visualType": "tactical_framework",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1418,7 +1418,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -1517,14 +1517,14 @@
     "date": "2026-10-03",
     "figureCaption": "Sub-200ms Court Contact: Low-Volume Plyometrics for Jump-Smash Height — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -1616,7 +1616,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -1661,14 +1661,14 @@
     "date": "2026-11-11",
     "figureCaption": "Defending Body Smashes Cleanly: Creating Torso Clearance Around the Hip and Chest — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -1712,7 +1712,7 @@
       "zone": "Service Target Zone",
       "x": 275,
       "y": 110,
-      "originX": 235,
+      "originX": 265,
       "originY": 220,
       "originLabel": "SERVICE BOX T"
     },
@@ -1757,14 +1757,14 @@
     "date": "2026-10-02",
     "figureCaption": "Core Anti-Rotation Strength: Locking Down Torque for Faster Base Recovery — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-footwork.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1809,14 +1809,14 @@
     "date": "2026-12-20",
     "figureCaption": "Scissor-Kick Rear-Court Rotation: Generating Torque and Forward Recovery Momentum — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "flat_drive",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1861,14 +1861,14 @@
     "date": "2026-11-30",
     "figureCaption": "Steepness vs. Raw Speed: Optimizing Contact Height and Shuttle Trajectory — On-court reference.",
     "courtTarget": {
-      "zone": "6-Point Court Hub",
-      "x": 300,
-      "y": 225,
-      "originX": 300,
-      "originY": 225,
-      "originLabel": "CENTRAL BASE"
+      "zone": "Opponent Target Zone",
+      "x": 450,
+      "y": 110,
+      "originX": 455,
+      "originY": 265,
+      "originLabel": "REAR FOREHAND"
     },
-    "visualType": "footwork_mechanics",
+    "visualType": "smash_steep",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -1913,12 +1913,12 @@
     "date": "2026-11-10",
     "figureCaption": "Solving the Hip-Seam Trap: Forehand vs. Backhand Defense Rules — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 145,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR BACKHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "assets/cat-netplay.jpg",
@@ -1968,7 +1968,7 @@
       "zone": "Service Target Zone",
       "x": 275,
       "y": 110,
-      "originX": 235,
+      "originX": 265,
       "originY": 220,
       "originLabel": "SERVICE BOX T"
     },
@@ -2017,14 +2017,14 @@
     "date": "2026-10-01",
     "figureCaption": "Staying Sharp Through Draw Round 4: Tournament Hydration & Fueling — On-court reference.",
     "courtTarget": {
-      "zone": "Service Target Zone",
-      "x": 275,
-      "y": 48,
-      "originX": 235,
-      "originY": 220,
-      "originLabel": "SERVICE BOX T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "net_tumbling",
+    "visualType": "tactical_framework",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2069,14 +2069,14 @@
     "date": "2026-12-19",
     "figureCaption": "The China Jump: Intercepting Flat Clears Before They Pass You — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Deep Baseline",
-      "x": 455,
-      "y": 55,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
       "originY": 225,
-      "originLabel": "DEFENSIVE BASE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "defensive_lift",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2121,12 +2121,12 @@
     "date": "2026-11-29",
     "figureCaption": "Baseline-to-Baseline Backhand Clears: High Elbow and Supination Leverage — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 450,
+      "zone": "Opponent Target Zone",
+      "x": 150,
       "y": 110,
-      "originX": 455,
+      "originX": 145,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR BACKHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -2176,7 +2176,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -2228,7 +2228,7 @@
       "zone": "Service Target Zone",
       "x": 275,
       "y": 110,
-      "originX": 235,
+      "originX": 265,
       "originY": 220,
       "originLabel": "SERVICE BOX T"
     },
@@ -2328,14 +2328,14 @@
     "date": "2026-12-18",
     "figureCaption": "Toe-First Braking: Saving Your Knees During Hard Rear-Court & Lateral Stops — On-court reference.",
     "courtTarget": {
-      "zone": "Service Target Zone",
-      "x": 275,
-      "y": 110,
-      "originX": 235,
-      "originY": 220,
-      "originLabel": "SERVICE BOX T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2379,14 +2379,14 @@
     "date": "2026-11-28",
     "figureCaption": "Round-the-Head Cross-Court Smash: Lateral Clearance and Early Pronation Angles — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 450,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2430,14 +2430,14 @@
     "date": "2026-11-08",
     "figureCaption": "Buying 150 Milliseconds: Pre-Contact Smash Cues Elite Defenders Read — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2484,7 +2484,7 @@
       "zone": "Service Target Zone",
       "x": 275,
       "y": 110,
-      "originX": 235,
+      "originX": 265,
       "originY": 220,
       "originLabel": "SERVICE BOX T"
     },
@@ -2532,14 +2532,14 @@
     "date": "2026-09-29",
     "figureCaption": "Why Static Stretching Kills First-Step Pop: A 12-Minute Court Warm-Up — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -2580,14 +2580,14 @@
     "date": "2026-12-17",
     "figureCaption": "Forehand Rear-Court Footwork: Angular Loading and Scissor-Kick Exit — On-court reference.",
     "courtTarget": {
-      "zone": "Service Target Zone",
-      "x": 275,
-      "y": 48,
-      "originX": 235,
-      "originY": 220,
-      "originLabel": "SERVICE BOX T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2727,7 +2727,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -2772,14 +2772,14 @@
     "date": "2026-09-28",
     "figureCaption": "Singles Four-Corner Attrition Tactics: Engineering Fatigue Across the Diagonal — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Deep Baseline",
-      "x": 455,
-      "y": 55,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
       "originY": 225,
-      "originLabel": "DEFENSIVE BASE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "defensive_lift",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-netplay.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2824,14 +2824,14 @@
     "date": "2026-12-16",
     "figureCaption": "Owning the Deep Backhand Corner: Around-the-Head Clearance & Braking — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2876,14 +2876,14 @@
     "date": "2026-11-26",
     "figureCaption": "Deception Through Symmetry: Identical Preparation for the Disguised Drop and Smash — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -2928,14 +2928,14 @@
     "date": "2026-11-06",
     "figureCaption": "The 5-to-10 Consecutive Smash Survival Protocol — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Deep Baseline",
-      "x": 455,
-      "y": 55,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
       "originY": 225,
-      "originLabel": "DEFENSIVE BASE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "defensive_lift",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -2983,7 +2983,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -3084,14 +3084,14 @@
     "date": "2026-12-15",
     "figureCaption": "Midcourt Side-Step Interception: Low Center of Mass and Lateral Drive — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "flat_drive",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_115902_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3136,12 +3136,12 @@
     "date": "2026-11-25",
     "figureCaption": "Low-Ceiling Pressure: Using the Flat Attacking Clear to Pin Opponents — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -3188,12 +3188,12 @@
     "date": "2026-11-05",
     "figureCaption": "Low-to-High Racket Preparation: Eliminating Defensive Lag Before Impact — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -3240,14 +3240,14 @@
     "date": "2026-10-16",
     "figureCaption": "Cross-Court Net Interception: Timing Angles and Footwork at the Tape — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3292,14 +3292,14 @@
     "date": "2026-09-26",
     "figureCaption": "Doubles Front-Back Rotation Triggers: Eliminating Mid-Court Hesitation — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "smash_steep",
+    "visualType": "tactical_framework",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_131018_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3343,14 +3343,14 @@
     "date": "2026-12-14",
     "figureCaption": "Net-to-Back Transition Speed: Braking the Lunge into Rear-Court Acceleration — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Deep Baseline",
-      "x": 455,
-      "y": 55,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
       "originY": 225,
-      "originLabel": "DEFENSIVE BASE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "defensive_lift",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg/960px-Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3394,14 +3394,14 @@
     "date": "2026-11-24",
     "figureCaption": "Sustaining the Wave: Doubles Rear-Court Rotation Under Attacking Pressure — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "flat_drive",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Badminton-sho_sasaki.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)",
     "cardVisual": "svg"
@@ -3445,12 +3445,12 @@
     "date": "2026-11-04",
     "figureCaption": "Defending Midcourt Heat: Eliminating Backswing Lag in 20 Centimeters — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
@@ -3499,7 +3499,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -3547,14 +3547,14 @@
     "date": "2026-09-25",
     "figureCaption": "Asymmetric Dominance: Mixed Doubles T-Control & Rear-Channel Coverage — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "net_tumbling",
+    "visualType": "tactical_framework",
     "photoUrl": "assets/cat-smash.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3595,14 +3595,14 @@
     "date": "2026-12-13",
     "figureCaption": "Back-to-Net Follow-Up: Converting Rear-Court Pressure into Front-Court Control — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Front Net",
-      "x": 165,
-      "y": 135,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
-      "originY": 230,
-      "originLabel": "MIDCOURT DEFENSE"
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "defensive_block",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -3694,7 +3694,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -3742,7 +3742,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -3787,14 +3787,14 @@
     "date": "2026-09-24",
     "figureCaption": "Wind & Drift Adaptation in Halls: Dialing in Trajectory & Baseline Margins — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "smash_steep",
+    "visualType": "tactical_framework",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3839,14 +3839,14 @@
     "date": "2026-12-12",
     "figureCaption": "Doubles Front-Player Micro-Steps: Continuous Pre-Tension Inside the Front Service Court — On-court reference.",
     "courtTarget": {
-      "zone": "Front Net Zone",
-      "x": 435,
-      "y": 140,
-      "originX": 360,
-      "originY": 185,
-      "originLabel": "FRONT COURT T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113908_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -3891,12 +3891,12 @@
     "date": "2026-11-22",
     "figureCaption": "Cutting Speed on Contact: Biomechanics of the Slice Drop Deceleration — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_113910_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -3996,9 +3996,9 @@
     "figureCaption": "The Deceptive Backhand Net Cross: Disguising Straight-to-Cross Release — On-court reference.",
     "courtTarget": {
       "zone": "Front Net Zone",
-      "x": 435,
+      "x": 165,
       "y": 140,
-      "originX": 360,
+      "originX": 195,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -4047,14 +4047,14 @@
     "date": "2026-09-23",
     "figureCaption": "Breaking Opponent Rhythm: Pace Manipulation & Predictive Disruption — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
-      "y": 110,
-      "originX": 455,
-      "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "smash_steep",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4152,9 +4152,9 @@
     "figureCaption": "Freezing the Straight Defender: The Reverse-Slice Cross-Court Drop — On-court reference.",
     "courtTarget": {
       "zone": "Front Net Zone",
-      "x": 165,
+      "x": 435,
       "y": 140,
-      "originX": 240,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -4206,7 +4206,7 @@
       "zone": "Midcourt Channel",
       "x": 440,
       "y": 115,
-      "originX": 170,
+      "originX": 420,
       "originY": 225,
       "originLabel": "MIDCOURT STANCE"
     },
@@ -4258,7 +4258,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -4307,14 +4307,14 @@
     "date": "2026-09-22",
     "figureCaption": "Momentum Management After Errors: Physiological Resets & Error-Streak Containment — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "COURT LOAD HUB"
     },
-    "visualType": "flat_drive",
+    "visualType": "tactical_framework",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yonex_German_Open_Badminton_Championships.jpg/960px-Yonex_German_Open_Badminton_Championships.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4412,7 +4412,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -4460,14 +4460,14 @@
     "date": "2026-10-31",
     "figureCaption": "Staying Calm on Match Point Defense — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "flat_drive",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-defense.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4562,14 +4562,14 @@
     "date": "2026-09-21",
     "figureCaption": "Two-Minute Reconnaissance: Scouting Opponent Flaws During Knock-Up — On-court reference.",
     "courtTarget": {
-      "zone": "Service Target Zone",
-      "x": 275,
-      "y": 48,
-      "originX": 235,
-      "originY": 220,
-      "originLabel": "SERVICE BOX T"
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "net_tumbling",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/cat-conditioning.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4610,14 +4610,14 @@
     "date": "2026-12-09",
     "figureCaption": "Avoiding Flat-Footed Landings: Forefoot Readiness and Eccentric Heel Control — On-court reference.",
     "courtTarget": {
-      "zone": "Midcourt Channel",
-      "x": 440,
-      "y": 115,
-      "originX": 170,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
+      "originX": 300,
       "originY": 225,
-      "originLabel": "MIDCOURT STANCE"
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "flat_drive",
+    "visualType": "footwork_mechanics",
     "photoUrl": "assets/hero-court.jpg",
     "photoCredit": "ProShot Studio",
     "cardVisual": "svg"
@@ -4658,12 +4658,12 @@
     "date": "2026-11-19",
     "figureCaption": "Precision Under Power: Reducing Unforced Smash Errors in Match Play — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_104750_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -4709,7 +4709,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -4757,7 +4757,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
@@ -4854,14 +4854,14 @@
     "date": "2026-12-08",
     "figureCaption": "Rhythm Resets After Off-Balance Shots — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Front Net",
-      "x": 165,
-      "y": 135,
+      "zone": "6-Point Court Hub",
+      "x": 300,
+      "y": 225,
       "originX": 300,
-      "originY": 230,
-      "originLabel": "MIDCOURT DEFENSE"
+      "originY": 225,
+      "originLabel": "CENTRAL BASE"
     },
-    "visualType": "defensive_block",
+    "visualType": "footwork_mechanics",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
     "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)",
     "cardVisual": "svg"
@@ -4906,12 +4906,12 @@
     "date": "2026-11-18",
     "figureCaption": "Repeatable Firepower: Multi-Shuttle Training for Smash Consistency — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 450,
+      "zone": "Opponent Target Zone",
+      "x": 150,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_123125_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -4958,12 +4958,12 @@
     "date": "2026-10-29",
     "figureCaption": "Ending Midline Collisions: Doubles Seam Ownership & One-Syllable Calls — On-court reference.",
     "courtTarget": {
-      "zone": "Opponent Attack Zone",
-      "x": 150,
+      "zone": "Opponent Target Zone",
+      "x": 450,
       "y": 110,
       "originX": 455,
       "originY": 265,
-      "originLabel": "REAR OVERHEAD"
+      "originLabel": "REAR FOREHAND"
     },
     "visualType": "smash_steep",
     "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg/960px-20260303_130702_Yonex_All_England_Open_Badminton_Championships_2026.jpg",
@@ -5013,7 +5013,7 @@
       "zone": "Front Net Zone",
       "x": 435,
       "y": 140,
-      "originX": 360,
+      "originX": 405,
       "originY": 185,
       "originLabel": "FRONT COURT T"
     },
