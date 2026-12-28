@@ -192,7 +192,7 @@ function renderList() {
     const leadPhoto = lead.photoUrl || CATEGORY_PHOTOS[lead.category] || "assets/hero-court.jpg";
     gridPosts = filtered.slice(1);
     featuredSlot.innerHTML = `
-      <a class="featured-card" href="#/post/${lead.slug}">
+      <a class="featured-card" href="posts/${lead.slug}.html">
         <img src="${leadPhoto}" alt="${lead.title}" referrerpolicy="no-referrer" />
         <div class="featured-content">
           <span class="featured-tag">Featured Brief &bull; ${lead.category} &bull; ${lead.date}</span>
@@ -223,7 +223,7 @@ function renderList() {
             ? `<div class="card-thumb" style="background:#070a0f;overflow:hidden;">${buildCourtDiagramSvg(post)}</div>`
             : `<img src="${photo}" alt="${post.title}" class="card-thumb" loading="lazy" referrerpolicy="no-referrer" />`;
         return `
-      <a class="card" href="#/post/${post.slug}" style="animation-delay:${idx * 20}ms">
+      <a class="card" href="posts/${post.slug}.html" style="animation-delay:${idx * 20}ms">
         ${visual}
         <div class="card-body">
           <div class="card-meta">
