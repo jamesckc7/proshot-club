@@ -1,5 +1,56 @@
 [
   {
+    "category": "Serve & Return",
+    "courtTarget": {
+      "originLabel": "ODD BOX RECEIVE (L=BH)",
+      "originX": 215,
+      "originY": 208,
+      "x": 84,
+      "y": 98,
+      "zone": "Left Midcourt Tramline"
+    },
+    "excerpt": "In a 15-point doubles sprint, every weak lift off a low serve gives away two fast points before the 8-point interval. Attack from the left odd box with an upright backhand-ready stance, driving straight down the tramline or pushing into the cross midcourt gap.",
+    "id": 200,
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Why Odd-Box Serve-Receive Decides Fast 3x15 Sets",
+        "body": "Under BWF 3x15 scoring taking effect on January 4, 2027, a doubles pair typically gets only seven to ten service-return turns before one side reaches 15 points, with a 60-second interval at 8. Standing in the left (odd) service box as a right-handed player, with your backhand guarding the straight alley and your forehand covering the middle, your worst habit is dropping your racket head below the 1.524m net tape and bailing out with a high lift. When a low serve struck below the 1.15m service ceiling skims just over the tape, crowding the short service line lets you intercept the shuttle above net height instead of letting it sink below your wrist. Once you meet it early, two flat replies strip the serving pair of their front-back attack: a fast drive straight down the left tramline, or a sharp push cross-court into the open right midcourt lane behind the server's left shoulder.",
+        "bullets": [
+          "Place your non-racket left foot slightly forward near the short service line with your heels lifted slightly off the floor so your first weight shift drives forward.",
+          "Hold your racket head level with your chin in a loose backhand-thumb-to-bevel grip so you can snap either a straight backhand drive or a cross-court forehand push without regripping.",
+          "Track the shuttle's height against the 1.524m tape first, and lift high to the back corners only if the serve drops well below tape level before your reach."
+        ]
+      },
+      {
+        "heading": "Straight Left-Tramline Drive vs. Cross-Court Midcourt Push",
+        "body": "From the odd box, a low serve aimed at the inner T invites a compact backhand straight drive down the left tramline. Keep your elbow ahead of your ribs, lead briefly with the butt cap, and squeeze your bottom three fingers against the thumb bevel so the shuttle skims flat past the server's right reach before the rear partner can load a smash. If the server shifts toward the T or leans into the straight alley expecting that drive, adjust just before contact by opening your racket face slightly toward the forehand side and pushing flat cross-court into the open right midcourt channel behind the server's left shoulder. Both replies travel flat or downward over the tape, forcing the rear opponent to hit upward from chest or waist height.",
+        "bullets": [
+          "Aim the straight left-tramline drive toward the deep midcourt boundary rather than the back baseline so the shuttle dips fast past the server's reach.",
+          "Keep your backswing shorter than 15 centimetres; wide wrist pulls telegraph your cross-court push and let the server intercept right at the net.",
+          "After hitting either flat reply, take one crisp recovery step toward the center T while your partner slides behind to cover the deep diagonal lift."
+        ]
+      },
+      {
+        "heading": "Managing Serve-Receive Risk at 8-Point Intervals and 14-All Deuce",
+        "body": "Short 15-point games punish reckless baseline-hunting returns, especially once the score hits 14–14 deuce where you need a two-point cushion (capped at 21 on a 20–20 sudden-death point). You do not need to paint the doubles sideline to steal initiative off the serve. Aim within a safe half-metre margin inside the left sideline, or tuck a soft push just past the server's raised racket. Whenever a tight serve pins you slightly late, resist forcing a flat cross-court drive into a waiting racket; cushion softly straight over the tape to force an upward reply instead.",
+        "bullets": [
+          "Run a 20-shuttle odd-box pressure drill: partner serves 15 low T serves and 5 flick serves while you must clear 16 returns flat without clipping the net tape.",
+          "At 7–7 before the 8-point interval or 14–14 in extension, pick your highest-percentage straight midcourt drive rather than attempting low-margin sideline flicks.",
+          "Check your post-return footwork with video from behind the baseline: your non-racket heel should never step backward on a tight low serve."
+        ]
+      }
+    ],
+    "takeaway": "Load your weight onto your front foot in the odd box with your racket at chin height, attack early with a short-swing straight tramline drive or cross midcourt push, and tighten your target margins at 7–7 and 14–14.",
+    "title": "Odd-Court Doubles Serve-Receive: Straight Tramline Drive vs. Cross Push in 3x15",
+    "visualType": "flat_drive",
+    "slug": "odd-court-doubles-serve-receive-straight-tramline-drive-200",
+    "date": "2026-12-29",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "category": "Grip & Biomechanics",
     "courtTarget": {
       "originLabel": "FOREHAND REAR CORNER",
