@@ -1,5 +1,56 @@
 [
   {
+    "id": 201,
+    "date": "2026-12-30",
+    "category": "Attack & Smash",
+    "title": "Forehand Rear Half-Smash to the Straight Hip Lane in 3x15 Singles",
+    "slug": "forehand-rear-half-smash-straight-hip-lane-3x15-201",
+    "readTime": "3 min read",
+    "excerpt": "Going for full-power sideline smashes early in a 15-point set drains your legs and feeds 14–14 deuce errors. Firing a steep 70% half-smash straight from your right rear forehand corner into a right-handed opponent's backhand hip forces weak straight blocks you can punish on shot three.",
+    "courtTarget": {
+      "originLabel": "REAR FH CORNER (R=FH)",
+      "originX": 445,
+      "originY": 255,
+      "x": 445,
+      "y": 95,
+      "zone": "Straight Midcourt Hip Lane"
+    },
+    "visualType": "smash_steep",
+    "sections": [
+      {
+        "heading": "Why Steep Half-Smashes Win Fast 3x15 Sets",
+        "body": "Under BWF 3x15 scoring taking effect on January 4, 2027, each game races to an eight-point interval in minutes and reaches extension at 14–14, capped by a 21-point sudden-death rally at 20–20. Unloading 100% jump smashes at the singles sideline early in a set leaves you winded and raises your risk of clipping the 1.524m net tape or drifting wide. From the right rear forehand corner (facing the net as a right-handed player: left is backhand, right is forehand), a controlled 70% half-smash aimed straight down the right lane steals time without blowing up your balance. Because a straight shot crosses the shortest distance over the net, your opponent has far less time to load a cross-court counter.",
+        "bullets": [
+          "Pick a target roughly 30 centimeters inside the right singles sideline at midcourt waist height instead of hunting the painted line.",
+          "Reserve full-power sideline smashes for short, floating clears inside the mid-backcourt; avoid forcing them from behind your baseline.",
+          "Track your error count before the 8-point interval: two cheap wide smash misses often decide a 15-point game before the break."
+        ]
+      },
+      {
+        "heading": "Abbreviated Forehand Whip Mechanics From the Rear Corner",
+        "body": "A deceptive half-smash shares the exact same overhead setup as a clear or steep drop until the last split-second before impact. Step back cleanly into your right rear corner, raise your non-racket left arm to sight the shuttle, and turn your chest sideways with a relaxed forehand V-grip. Rather than pulling your shoulder into a full torso follow-through across your body, catch the shuttle high in front of your right shoulder and fire a compact forearm pronation snap. Stopping the swing slightly earlier keeps the shuttle diving steeply into a right-handed opponent's cramped backhand hip while leaving your weight poised to push forward.",
+        "bullets": [
+          "Keep a loose two-finger gap on the handle until the final 15 centimeters of swing, then squeeze your bottom three fingers at contact.",
+          "Angle the racket face slightly downward through forearm pronation so the shuttle crosses just above the 1.524m tape and drops fast toward knee level.",
+          "Land on your non-racket left foot after the scissor switch with your right heel pushing immediately toward the center T."
+        ]
+      },
+      {
+        "heading": "Following Up the Straight Hip Jam With Shot Three",
+        "body": "The straight hip half-smash works best as a two-shot combination, not a single-stroke winner. When your steep half-smash jams a right-handed defender around their left hip or backhand shoulder, their most natural emergency answer is a soft straight block back into your front right forecourt or a short straight lift. Because you hit straight and avoided over-rotating your torso, your recovery step already lines up down the right channel. Stay balanced on the balls of your feet after your split-step, cover the straight net block with your forehand, and finish the point with a crisp push to the open left-side forehand corner.",
+        "bullets": [
+          "Expect roughly 70% of jammed body-hip blocks to land straight inside your right forecourt, so shade your post-smash split-step half a step right of center.",
+          "Drill the 1-2 pattern with a feeder: half-smash straight from your right rear corner, split-step near midcourt, then step forward to tap or push the straight block.",
+          "At 14–14 deuce or 19–19 approaching the 21-point cap, keep the target pinned to the opponent's body before trying wide cross-court angles."
+        ]
+      }
+    ],
+    "takeaway": "From your right rear forehand corner, trade low-percentage sideline power for a compact 70% half-smash straight into your opponent's backhand hip lane, then step straight down the right channel to punish the weak block.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "category": "Serve & Return",
     "courtTarget": {
       "originLabel": "ODD BOX RECEIVE (L=BH)",
