@@ -1,5 +1,56 @@
 [
   {
+    "id": 202,
+    "date": "2026-12-31",
+    "category": "Net Play & Deception",
+    "title": "Left-Forecourt Backhand Tumbling Hairpin off a Fast Drop in 3x15 Singles",
+    "slug": "left-forecourt-backhand-tumbling-hairpin-3x15-202",
+    "readTime": "3 min read",
+    "excerpt": "Bailing out with a high lift whenever a fast drop attacks your left backhand forecourt invites a straight smash in a 15-point sprint. Meet the cork right near the 1.524m tape with a quiet backhand bevel cushion to force an upward reply.",
+    "courtTarget": {
+      "originLabel": "LEFT FORECOURT (L=BH)",
+      "originX": 165,
+      "originY": 192,
+      "x": 165,
+      "y": 142,
+      "zone": "Straight Tight Net Tape"
+    },
+    "visualType": "net_tumbling",
+    "sections": [
+      {
+        "heading": "Stop Feeding Rear Attackers Off Left-Corner Drops",
+        "body": "Once BWF's 3x15 format takes effect on January 4, 2027, an 8-point interval arrives fast enough that two loose forecourt rescues can hand away half a set, and a tight game reaches 14–14 deuce with a 21-point cap at 20–20. From a right-handed player's view facing the net (left is backhand, right is forehand), opponents repeatedly slice fast drops into your left front corner hoping to catch your racket low. Lifting every tight drop back to the baseline lets the attacker camp in the rear corners and pound steep smashes. A soft, straight tumbling hairpin over the 1.524m tape breaks that pattern immediately and forces your opponent to hit upward.",
+        "bullets": [
+          "Track your left-corner replies in practice matches: if more than 70% leave your strings as high lifts, opponents will camp in the rear court waiting for your rescue.",
+          "Save deep defensive lifts for drops you genuinely catch near shin height; anything around tape or chest height deserves a neutral net reset.",
+          "Play the hairpin straight down the left tramline on tight rescues because the shorter path across the net cuts off cross-court interceptions."
+        ]
+      },
+      {
+        "heading": "Softening the Backhand Contact Window at the 1.524m Tape",
+        "body": "Clean tumbling hairpins come from racket-head stillness and loose fingers rather than an upward scoop. As your right racket leg lunges into the left forecourt with toes angled toward the left sideline, extend your elbow early so the racket head reaches shuttle height before your front heel plants. Hold a relaxed backhand bevel grip with your thumb resting along the angled top-left bevel and a two-finger gap inside your palm. Just before the cork hits the upper third of the string bed, let the strings absorb the drop's pace instead of punching forward, rolling slightly with a gentle forearm supination brush. That light touch starts the cork tumbling tight over the 1.524m tape inside your opponent's short service line.",
+        "bullets": [
+          "Keep your wrist steady and slightly cocked back during the lunge so the strings face roughly 45 degrees upward without flipping late.",
+          "Track the cork right onto the strings, keeping your follow-through under 10 centimetres so the hairpin clears the tape by a finger-width.",
+          "Avoid choking all the way up to the cone on a deep stretch—staying near the middle handle gives you extra reach without jamming your shoulder."
+        ]
+      },
+      {
+        "heading": "Covering the Straight Lift and Cross Dribble Reply",
+        "body": "A tight straight hairpin only pays off when your recovery anticipates the two realistic replies it leaves. Because the shuttle drops steeply near the left net post (the opponent's right forehand post), they must either scoop a defensive straight lift toward your rear backhand corner or risk a delicate cross-court dribble toward your right forehand side. Stay balanced on your lunging right foot for a beat after contact with your racket held near tape height. Never hop backward to the center T while the shuttle is still crossing the net; read their wrist first, then step across to tap a loose dribble or push off your front heel for the deep lift.",
+        "bullets": [
+          "Drill a 12-shuttle feeder sequence from the rear right corner: partner feeds fast drops to your left forecourt while you alternate 2 straight hairpins and 1 deceptive flat push.",
+          "Watch the opponent's racket angle at waist height—a flat, open face signals a lift, whereas a tucked elbow near the tape warns of a counter-hairpin or cross dribble.",
+          "At 7–7 approaching the interval or 14–14 in extension, aim 5 centimetres higher over the 1.524m tape instead of hunting for a net-cord roll."
+        ]
+      }
+    ],
+    "takeaway": "Lunge into your left forecourt with your racket head already at tape height, absorb the drop with a relaxed thumb-bevel brush to tumble it straight over the 1.524m net, and hold near the front line ready for the weak lift or cross dribble.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "id": 201,
     "date": "2026-12-30",
     "category": "Attack & Smash",
