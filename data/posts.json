@@ -1,5 +1,56 @@
 [
   {
+    "id": 203,
+    "date": "2027-01-01",
+    "category": "Footwork & Movement",
+    "title": "Right-Forecourt Chasse-to-Lunge Footwork and Split Recovery in 3x15 Singles",
+    "slug": "right-forecourt-chasse-to-lunge-footwork-3x15-203",
+    "readTime": "3 min read",
+    "excerpt": "Reaching late into your right forehand net corner forces an emergency scoop that floats high over the 1.524m tape. Use a compact two-beat chasse-to-lunge from central base and a front-heel pushback to hold tight 3x15 rallies.",
+    "courtTarget": {
+      "originLabel": "CENTRAL BASE (RH)",
+      "originX": 300,
+      "originY": 225,
+      "x": 435,
+      "y": 188,
+      "zone": "Right Forecourt Corner"
+    },
+    "visualType": "footwork_mechanics",
+    "sections": [
+      {
+        "heading": "Stopping Late Lunges in the Right Forecourt",
+        "body": "Under BWF's 3x15 scoring system taking effect on January 4, 2027, games sprint to an eight-point interval in minutes and go to a two-point deuce at 14–14 with a hard 21-point cap at 20–20. From a right-handed player's view facing the net (left is backhand, right is forehand), a crisp drop or spinning net shot into your right forecourt exposes a slow first step right away. Players who take three hurried running steps arrive with their chest slumped forward and their racket dropping below the 1.524m tape. From that cramped angle, your only rescue is a shallow defensive lift that hands your opponent an easy midcourt kill.",
+        "bullets": [
+          "Time your split-step so both feet land on the balls of your feet at the exact instant the opponent's strings contact the shuttle, never half a beat afterward.",
+          "Check your racket position during the first step out of the split: keep the head lifted near chest height in a relaxed forehand V-grip rather than swinging low beside your hip.",
+          "Watch your unforced forecourt error count before the 8-point interval—two late net-tape clips often hand away an entire 15-point game."
+        ]
+      },
+      {
+        "heading": "Two-Beat Chasse Lunge From Central Base",
+        "body": "Reaching the right forecourt on time takes two rhythmic beats, not a frantic sprint. Out of your split-step near central base (slightly behind the short service line), load your non-racket left leg to drive your right foot toward the right front post, bring your left foot up in a short chasse gather step to carry your hips into range, and then stride out onto your right racket leg in a controlled lunge. Land heel-first and roll smoothly onto the forefoot, keeping your right toes and kneecap aligned toward the right front corner so your knee never collapses inward. Extending your right arm early during the stride lets you meet the shuttle close to tape height without twisting your spine.",
+        "bullets": [
+          "Angle your right foot 20 to 30 degrees outward toward the right sideline on landing so your ankle and knee absorb braking force cleanly.",
+          "Keep your non-racket left arm raised behind your torso for counterbalance; dropping that free arm pulls your chest forward over your front knee.",
+          "Leave a two-finger gap in your palm until contact so you can choose smoothly between a tight straight hairpin, a cross-court tumble, or a deep flick lift."
+        ]
+      },
+      {
+        "heading": "Heel-Push Recovery Back Toward the Center T",
+        "body": "Great front-court footwork fails if your recovery leaves you stuck inside the short service line admiring your net shot. The moment the shuttle leaves your strings, drive down through your front right heel and glute to reverse your momentum backward rather than hopping vertically off your toes. Pull your right foot back into a brisk reverse chasse toward central base, staying square enough to read whether your opponent replies with a counter-hairpin or a deep clear to your rear backhand corner. Re-load a light split-step right near the T just before they strike, keeping your legs ready for either a second net exchange or a fast pivot back.",
+        "bullets": [
+          "Run a 10-shuttle right-forecourt shadow-and-feed set: partner drops 10 shuttles to the right net corner while you execute a tight hairpin and recover behind the short service line before the next feed.",
+          "Film your front lunge from the sideline once a week to verify your torso stays upright and your front shin stays roughly vertical over your heel.",
+          "At 7–7 approaching the interval or 14–14 in extension, resist rushing straight onto the net after a loose hairpin—recover half a step back to cover the straight flick lift."
+        ]
+      }
+    ],
+    "takeaway": "Time your split-step to the opponent's impact, glide diagonally with a two-beat chasse into a heel-to-toe right forehand lunge, and drive straight back through your front heel to reset at central base.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "id": 202,
     "date": "2026-12-31",
     "category": "Net Play & Deception",
