@@ -127,7 +127,7 @@ function buildSecondaryDiagramSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20270102v19");
+    const res = await fetch("data/posts.json?v=20270102v20");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
@@ -155,6 +155,17 @@ function renderCategories() {
     });
   });
 }
+
+const CATEGORY_THEMES = {
+  "Attack & Smash": "theme-crimson",
+  "Net Play & Deception": "theme-violet",
+  "Footwork & Movement": "theme-emerald",
+  "Defense & Counter": "theme-sky",
+  "Grip & Biomechanics": "theme-amber",
+  "Serve & Return": "theme-teal",
+  "Conditioning & Tactics": "theme-indigo",
+};
+function getThemeClass(cat) { return CATEGORY_THEMES[cat] || "theme-indigo"; }
 
 const LAYOUT_LABELS = {
   story_prose: "Court Essay",
@@ -337,8 +348,9 @@ function renderList() {
       .map((post, idx) => {
         const visual = renderCardVisual(post);
         const badge = LAYOUT_LABELS[post.layoutType] || "Brief";
+        const themeCls = getThemeClass(post.category);
         return `
-      <div class="card" style="animation-delay:${idx * 20}ms">
+      <div class="card ${themeCls}" style="animation-delay:${idx * 20}ms">
         <a href="posts/${post.slug}.html" style="text-decoration:none;color:inherit;display:block;">${visual}</a>
         <div class="card-body">
           <div class="card-meta">
@@ -464,7 +476,9 @@ function renderReader(slug) {
 
   const tagsHtml = renderTagPills(post.tags);
   const takeaway = post.takeaway ? `<blockquote><strong>Coach's Cue:</strong> ${post.takeaway}</blockquote>` : "";
-  document.getElementById("readerBody").innerHTML = bodyHtml + takeaway + tagsHtml;
+  const readerEl = document.getElementById("readerBody");
+  readerEl.className = `reader-body ${getThemeClass(post.category)}`;
+  readerEl.innerHTML = bodyHtml + takeaway + tagsHtml;
   document.getElementById("readerBody").querySelectorAll(".tag-pill").forEach((btn) => {
     btn.addEventListener("click", () => {
       searchQuery = btn.dataset.tag || "";
