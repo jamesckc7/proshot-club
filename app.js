@@ -127,7 +127,7 @@ function buildSecondaryDiagramSvg(post) {
 
 async function init() {
   try {
-    const res = await fetch("data/posts.json?v=20270102v20");
+    const res = await fetch("data/posts.json?v=20270102v21");
     allPosts = await res.json();
     renderCategories();
     handleRoute();
