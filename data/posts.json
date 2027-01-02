@@ -1,5 +1,56 @@
 [
   {
+    "id": 204,
+    "date": "2027-01-02",
+    "category": "Defense & Counter",
+    "title": "Left-Lane Backhand Soft Block Against Steep Smashes in 3x15 Singles",
+    "slug": "left-lane-backhand-soft-block-3x15-singles-204",
+    "readTime": "3 min read",
+    "excerpt": "Emergency high lifts off a steep smash into your left backhand lane hand the attacker another baseline swing in a 15-point sprint. Absorb the shuttle just ahead of your hip with a soft thumb-grip block so it drops tight over the 1.524m net tape.",
+    "courtTarget": {
+      "originLabel": "LEFT MIDCOURT (L=BH)",
+      "originX": 195,
+      "originY": 238,
+      "x": 155,
+      "y": 138,
+      "zone": "Straight Net Soft Block"
+    },
+    "visualType": "defensive_block",
+    "sections": [
+      {
+        "heading": "Why High Rescues Cost Too Much in 3x15 Singles",
+        "body": "Scooping every left-lane smash high to the rear baseline costs too much ground once BWF's 3x15 format starts on January 4, 2027. With a 60-second interval arriving as soon as either side reaches 8 points, two-point extension at 14–14, and a sudden-death 21st point at 20–20, feeding an attacker back-to-back overhead swings quickly burns half a game. Seen from a right-handed player's court view (left is backhand, right is forehand), opponents target your left sideline with steep smashes to pin your racket low. Replacing that panic lift with a quiet straight soft block just over the tape drags the rear smasher into a long forward sprint and steals back rally tempo.",
+        "bullets": [
+          "Count how many points you lose to back-to-back smashes before the 8-point interval; even two weak midcourt lifts can give away an entire 15-point game.",
+          "Send the soft block straight down the left sideline rather than cross-court because the shorter flight path gives the rear smasher less time to arrive above tape height.",
+          "Save deep defensive lifts for smashes you catch near the floor; any shuttle intercepted between hip and chest height is high enough for a controlled block."
+        ]
+      },
+      {
+        "heading": "Backhand Thumb Grip and String-Bed Cushion Mechanics",
+        "body": "A tight soft block comes from racket-head stillness and relaxed fingers, never a forward jab. Set a wide defensive stance just behind midcourt with knees bent, heels light, and your racket resting out in front of your torso slightly biased toward the backhand side so both hips stay protected. Switch into a loose backhand thumb grip—thumb pad flat across the wide bevel with a two-finger gap in your palm—and track the smash out ahead of your left hip (L=BH). Push the racket head forward only a few centimetres to meet the cork early, letting your fingers stay soft at contact so the string bed deadens the shuttle's pace instead of popping it back into midcourt.",
+        "bullets": [
+          "Keep your right elbow slightly away from your ribs so your forearm has room to angle the string face cleanly over the net tape.",
+          "Tilt the racket face roughly 15 to 20 degrees upward at impact—a flat vertical face sends fast smashes straight into the tape, while an overly open face pops the shuttle up for a net kill.",
+          "Avoid swinging your wrist through the shuttle; stop the follow-through within 10 centimetres so the shuttle loses pace and drops inside the opponent's short service line."
+        ]
+      },
+      {
+        "heading": "Stepping In to Cover the Hairpin or Flat Push",
+        "body": "A soft block only pays off if your footwork claims the front court right after contact. Once the shuttle drops cleanly over the tape down the left lane, a right-handed attacker sprinting in from their rear forehand corner has only two realistic replies: a tight counter-hairpin to your left forecourt, or a flat push past you toward the rear corners. Resist hopping back toward the baseline after you block. Shift your weight one compact half-step forward onto the balls of your feet with your racket held near chest height so you can step straight in to tap a loose net shot or pivot quickly for a late lift.",
+        "bullets": [
+          "Against a right-handed attacker, read their racket head as they lunge into their right forehand corner; a dropped wrist signals an upward lift, while a compact face near tape level warns of a hairpin or push.",
+          "Run a 10-shuttle half-court drill where a partner smashes 10 shuttles into your left hip lane while you block straight inside the short service line and step forward to intercept the follow-up feed.",
+          "When a game tightens around 7–7 or 14–14, give yourself 10 centimetres of clearance above the tape instead of hunting for the white cord so you never hand away an unforced net miss."
+        ]
+      }
+    ],
+    "takeaway": "Meet steep left-lane smashes ahead of your hip with a relaxed backhand thumb grip, absorb the pace without swinging through so the shuttle drops tight over the 1.524m center net line, and step half a pace forward to hunt the weak net reply.",
+    "photoUrl": "",
+    "photoCredit": "",
+    "cardVisual": "svg"
+  },
+  {
     "id": 203,
     "date": "2027-01-01",
     "category": "Footwork & Movement",
